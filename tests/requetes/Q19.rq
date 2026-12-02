@@ -1,0 +1,10 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?modele ?parametre ?classe
+WHERE {
+  VALUES ?classe { dsim:ParameterToReestimate dsim:ParameterToReplace
+                   dsim:ParameterToRecalculate }
+  ?modele dsim:hasParameter ?parametre .
+  ?parametre a ?classe .
+}

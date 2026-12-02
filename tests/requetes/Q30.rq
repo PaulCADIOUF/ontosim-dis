@@ -1,0 +1,12 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?m1 ?m2 ?forme ?sorte
+WHERE {
+  VALUES ?forme { dsim:AcuteCourseDiseaseKnowledge dsim:ChronicCourseDiseaseKnowledge
+                  dsim:ProgressiveCourseDiseaseKnowledge dsim:TransientCourseDiseaseKnowledge }
+  VALUES ?sorte { dsim:CoupledDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge }
+  ?m1 a ?forme , ?sorte .
+  ?m2 a ?forme , ?sorte .
+  FILTER (STR(?m1) < STR(?m2))
+}

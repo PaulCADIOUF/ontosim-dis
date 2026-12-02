@@ -1,0 +1,13 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?modele ?etat
+WHERE {
+  ?modele (dsim:hasCompartment|dsim:hasAgentType/dsim:hasAgentState) ?c0 .
+  ?c0 dsim:representsHealthState ?e0 .
+  ?maladie dsim:hasHealthState ?e0 , ?etat .
+  FILTER NOT EXISTS {
+    ?modele (dsim:hasCompartment|dsim:hasAgentType/dsim:hasAgentState) ?c .
+    ?c dsim:representsHealthState ?etat .
+  }
+}

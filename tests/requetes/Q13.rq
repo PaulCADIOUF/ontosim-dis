@@ -1,0 +1,13 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?maladie ?modele ?paradigme
+WHERE {
+  { ?modele a dsim:CompartmentalModel ; dsim:hasCompartment ?c .
+    BIND("compartiments" AS ?paradigme) }
+  UNION
+  { ?modele a dsim:AgentBasedModel ; dsim:hasAgentType/dsim:hasAgentState ?c .
+    BIND("multi-agents" AS ?paradigme) }
+  ?c dsim:representsHealthState ?etat .
+  ?maladie dsim:hasHealthState ?etat .
+}

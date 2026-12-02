@@ -1,0 +1,9 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?transition
+WHERE {
+  ?transition dsim:isGovernedBy ?d1 , ?d2 .
+  ?d1 a dsim:PopulationCoupledDeterminant .
+  ?d2 a dsim:IndividualDeterminant .
+}

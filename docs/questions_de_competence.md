@@ -1,9 +1,9 @@
 # OntoSim-Dis, Questions de compétence
 
-**Version du 17 novembre 2026.**
+**Version du 2 décembre 2026.**
 
-**Ce qui a changé depuis le 19 octobre.** Q19 passe à `OK` : le module 4-Transfer classe les
-paramètres à réestimer, à remplacer ou à recalculer quand un modèle change de contexte.
+**Ce qui a changé depuis le 17 novembre.** Les requêtes SPARQL sont dans le dépôt, dans `tests/requetes/` : une
+par question des groupes 1 à 4 et 7, sauf Q6, avec leurs réponses attendues.
 
 **Colonne « état ».**
 

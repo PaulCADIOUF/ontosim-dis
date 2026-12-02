@@ -1,0 +1,11 @@
+PREFIX dsim: <https://w3id.org/ontosim-dis#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+SELECT ?maladie ?transition ?sorte
+WHERE {
+  ?maladie dsim:hasStateTransition ?transition .
+  ?transition dsim:isGovernedBy ?determinant .
+  { ?determinant a dsim:PopulationCoupledDeterminant . BIND("couplé" AS ?sorte) }
+  UNION
+  { ?determinant a dsim:IndividualDeterminant . BIND("individuel" AS ?sorte) }
+}

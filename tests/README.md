@@ -16,3 +16,5 @@ Dans Protégé :
 3. Regarder les types inférés, en jaune, dans l'onglet des individus.
 
 Le fichier `catalog-v001.xml` dit à Protégé de lire les couches dans `src/ontology/`, au lieu de les chercher sur w3id.org. Les tests peuvent donc rester dans ce dossier, contrairement à ce que dit encore leur en-tête.
+
+Le dossier `requetes/` contient les requêtes SPARQL des questions de compétence et leurs réponses attendues ; son README dit comment les lancer avec ROBOT.
