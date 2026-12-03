@@ -3,9 +3,18 @@ PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 SELECT ?m1 ?m2 ?forme ?sorte
 WHERE {
-  VALUES ?forme { dsim:AcuteCourseDiseaseKnowledge dsim:ChronicCourseDiseaseKnowledge
-                  dsim:ProgressiveCourseDiseaseKnowledge dsim:TransientCourseDiseaseKnowledge }
-  VALUES ?sorte { dsim:CoupledDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge }
+  # Les huit couples (forme, sorte) sont dans une seule liste : avec deux listes
+  # VALUES, rdflib met près de trois minutes à répondre, au lieu d'un instant.
+  VALUES (?forme ?sorte) {
+    (dsim:AcuteCourseDiseaseKnowledge dsim:CoupledDiseaseKnowledge)
+    (dsim:AcuteCourseDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge)
+    (dsim:ChronicCourseDiseaseKnowledge dsim:CoupledDiseaseKnowledge)
+    (dsim:ChronicCourseDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge)
+    (dsim:ProgressiveCourseDiseaseKnowledge dsim:CoupledDiseaseKnowledge)
+    (dsim:ProgressiveCourseDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge)
+    (dsim:TransientCourseDiseaseKnowledge dsim:CoupledDiseaseKnowledge)
+    (dsim:TransientCourseDiseaseKnowledge dsim:IndividualProgressionDiseaseKnowledge)
+  }
   ?m1 a ?forme , ?sorte .
   ?m2 a ?forme , ?sorte .
   FILTER (STR(?m1) < STR(?m2))
