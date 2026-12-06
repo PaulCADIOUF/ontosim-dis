@@ -17,3 +17,13 @@ Dans Protégé :
 Le fichier `catalog-v001.xml` dit à Protégé de lire l'ontologie dans `src/ontology/`, au lieu de la chercher sur w3id.org. Il est produit par `tools/version.py`, qui met aussi à jour l'import de chaque application quand le numéro de l'ontologie change.
 
 Chaque application est aussi vérifiée par `bash tools/audit_tout.sh`, avec toute l'ontologie.
+
+## Les formules des modèles à compartiments
+
+Dans un modèle à compartiments, les taux (`rateExpression`), les équations (`equationExpression`) et les paramètres calculés (`parameterExpression`) s'écrivent pour qu'un programme puisse les lire, comme le fait la plateforme OntoSim-Dis :
+
+- une formule n'emploie que des nombres, les symboles des compartiments du modèle (`compartmentSymbol`) et ceux de ses paramètres, `t` pour le temps en jours depuis le début du scénario, les opérations `+ - * / **` et les fonctions `exp` et `Max` ;
+- le nom d'un paramètre (`parameterName`) est son symbole, ou une expression d'un seul symbole : `1/sigma` vaut 5,3 jours, donc `sigma` vaut 1/5,3 par jour ;
+- une condition initiale se nomme `X(0)` ou `X(t0)`, où `X` est le symbole d'un compartiment, ou d'un compteur comme les cas cumulés `C` chez Althaus ;
+- le taux d'un flux s'applique à chaque individu du compartiment de départ : le flux vaut le taux multiplié par l'effectif de ce compartiment ;
+- une équation s'écrit `dX/dt = …`, où `X` est le symbole du compartiment qu'elle gouverne.
