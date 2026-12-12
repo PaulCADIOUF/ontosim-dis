@@ -2,6 +2,8 @@
 
 *An OWL 2 ontology of disease simulation models.*
 
+Documentation: <https://w3id.org/ontosim-dis>
+
 OntoSim-Dis is an OWL 2 DL ontology of disease simulation models. It describes a model, compartmental or agent-based: its structure, its parameters, its execution. It also describes what the model represents: the disease, that is, its health states, the transitions between these states and what governs each transition, and the context for which the model was built. It focuses on infectious diseases: a dedicated module covers pathogens, hosts, vectors, reservoirs and transmission routes, on top of a core common to all diseases.
 
 Its central distinction concerns risk: does it depend on the state of the population, as in a communicable disease, or only on the individual? You describe a model and the disease it represents, and the reasoner infers whether the disease is coupled to the population, and whether the model captures this coupling.
