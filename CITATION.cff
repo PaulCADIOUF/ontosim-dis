@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use OntoSim-Dis, please cite it as below."
+title: "OntoSim-Dis: an ontology of disease simulation models"
+abstract: "OntoSim-Dis is an OWL 2 DL ontology of disease simulation models. It describes a model, compartmental or agent-based: its structure, its parameters, its execution. It also describes what the model represents: the disease, that is, its health states, the transitions between these states and what governs each transition, and the context for which the model was built. It focuses on infectious diseases: a dedicated module covers pathogens, hosts, vectors, reservoirs and transmission routes, on top of a core common to all diseases. This repository contains the ten modules of the ontology, the layer 5 applications (published models described with the ontology) and the SPARQL queries of the competency questions."
+authors:
+  - given-names: "Paul Cheikh Anta"
+    family-names: "Diouf"
+    orcid: "https://orcid.org/0009-0002-7535-5482"
+    affiliation: "Université Assane Seck de Ziguinchor"
+license: CC-BY-4.0
+repository-code: "https://github.com/PaulCADIOUF/ontosim-dis"
+url: "https://w3id.org/ontosim-dis"
+keywords:
+  - ontology
+  - OWL 2
+  - disease simulation models
+  - compartmental models
+  - agent-based models
+  - infectious diseases
+  - epidemiology
