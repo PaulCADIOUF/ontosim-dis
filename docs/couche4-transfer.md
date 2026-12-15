@@ -1,10 +1,10 @@
 # OntoSim-Dis — Couche 4-Transfer : changer un modèle de contexte
 
 **Fichier :** `src/ontology/layer4-transfer.ttl`
-**IRI :** `https://w3id.org/ontosim-dis/layer4-transfer` — version `https://w3id.org/ontosim-dis/layer4-transfer/1.3`
-**Importe :** `https://w3id.org/ontosim-dis/layer4-context/1.3`
+**IRI :** `https://w3id.org/ontosim-dis/layer4-transfer` — version `https://w3id.org/ontosim-dis/layer4-transfer/1.4`
+**Importe :** `https://w3id.org/ontosim-dis/layer4-context/1.4`
 **Licence :** CC BY 4.0
-**Statut :** version 1.3. Module ajouté en novembre 2026, dans la version 1.2 ; la 1.3 lui
+**Statut :** version 1.4. Module ajouté en novembre 2026, dans la version 1.2 ; la 1.3 lui
 ajoute une cinquième origine, « mesurée ». Voir *Versionnement*.
 
 ## Rôle
@@ -166,5 +166,5 @@ d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documen
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. L'ajout de ce module a fait
 passer l'ensemble de 1.1 à 1.2, en un seul geste ; l'ajout de l'origine « mesurée » l'a fait
-passer en 1.3. Voir la fiche de la couche 2,
+passer en 1.3. La 1.4, en décembre 2026, ne change aucun axiome : elle est la première version archivée sur Zenodo. Voir la fiche de la couche 2,
 *Versionnement*.
