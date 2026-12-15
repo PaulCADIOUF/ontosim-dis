@@ -1,5 +1,7 @@
 # OntoSim-Dis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25218218.svg)](https://doi.org/10.5281/zenodo.25218218)
+
 *An OWL 2 ontology of disease simulation models.*
 
 Documentation: <https://w3id.org/ontosim-dis>
