@@ -1,5 +1,5 @@
 <https://w3id.org/ontosim-dis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/ontosim-dis> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/ontosim-dis/1.3> .
+<https://w3id.org/ontosim-dis> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/ontosim-dis/1.4> .
 <https://w3id.org/ontosim-dis> <http://purl.org/dc/terms/abstract> "OntoSim-Dis represents disease simulation models: their structure, their paradigm, compartmental or agent-based, their parameters and their execution. It also describes what each model represents: the disease, with its health states, its transitions and what governs each transition, and the context for which the model was built. It focuses on infectious diseases: a dedicated module covers pathogens, hosts, vectors, reservoirs and transmission routes, on top of a core common to all diseases."@en .
 <https://w3id.org/ontosim-dis> <http://purl.org/dc/terms/abstract> "OntoSim-Dis représente les modèles de simulation des maladies : leur structure, leur paradigme, à compartiments ou multi-agents, leurs paramètres et leur exécution. Elle décrit aussi ce que chaque modèle représente : la maladie, avec ses états de santé, ses transitions et ce qui gouverne chaque transition, et le contexte pour lequel le modèle a été construit. Elle est centrée sur les maladies infectieuses : un module leur est consacré (agents pathogènes, hôtes, vecteurs, réservoirs, voies de transmission), au-dessus d'un noyau commun à toutes les maladies."@fr .
 <https://w3id.org/ontosim-dis> <http://purl.org/dc/terms/created> "2026" .
@@ -13,7 +13,7 @@
 <https://w3id.org/ontosim-dis> <http://www.w3.org/2000/01/rdf-schema#comment> "The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.\nIts central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling."@en .
 <https://w3id.org/ontosim-dis> <http://www.w3.org/2000/01/rdf-schema#label> "OntoSim-Dis - complete ontology"@en .
 <https://w3id.org/ontosim-dis> <http://www.w3.org/2000/01/rdf-schema#label> "OntoSim-Dis - ontologie complète"@fr .
-<https://w3id.org/ontosim-dis> <http://www.w3.org/2002/07/owl#versionInfo> "1.3" .
+<https://w3id.org/ontosim-dis> <http://www.w3.org/2002/07/owl#versionInfo> "1.4" .
 # 
 # 
 # #################################################################
