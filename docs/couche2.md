@@ -199,7 +199,7 @@ classe insatisfiable. Les deux erreurs du 8 octobre (les guillemets en trop dans
 Les six avertissements signalent des propriétés déclarées sans apparaître dans un axiome :
 `hasExecutionKnowledge`, `hasModelNature`, `hasModelPurpose`, `hasModelScope`,
 `hasUncertaintyDistribution`, `producesResult`. Elles servent à décrire un modèle précis, ce
-que feront les fichiers de la couche 5, pas à raisonner ; la revue finale des propriétés
+que feront les applications, pas à raisonner ; la revue finale des propriétés
 décoratives tranchera.
 
 Pour reproduire, depuis la racine du dépôt (installation : voir `tools/README.md`) :

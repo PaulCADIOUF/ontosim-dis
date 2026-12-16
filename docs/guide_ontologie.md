@@ -20,7 +20,8 @@ terme.
 | **Couche 2** | Comment modélise-t-on ? | modèle, paramètre, état, transition |
 | **Couche 3** | Avec quel paradigme ? | compartiment, flux, agent, interaction |
 | **Couche 4** | Que modélise-t-on ? | maladie, état de santé, population, pathogène |
-| **Couche 5** *(commencée)* | Quel cas précis ? | le modèle d'Althaus (2014) sur Ebola, la schistosomiase au Sénégal |
+
+Les applications ne forment pas une couche : elles ne créent aucun terme et décrivent chacune un cas précis, comme le modèle d'Althaus (2014) sur Ebola, avec le vocabulaire des quatre couches (voir « Les applications » plus bas).
 
 **La règle de décision :** avant d'ajouter un terme, demandez-vous à quelle question il répond.
 Si c'est « comment modéliser », il va en couche 2, même s'il parle de maladie dans votre tête.
@@ -185,7 +186,7 @@ se garde tel quel.
 **Pourquoi un fichier à part :** 4-Context décrit un contexte, il ne dit rien de ce qui arrive
 quand on en change. Ce fichier ajoute cette question sans toucher à la description du contexte.
 
-## Couche 5 — les applications
+## Les applications (hors de l'ontologie)
 
 Un fichier par cas étudié, dans `src/applications/`. Chacun décrit un modèle publié avec le
 vocabulaire des couches 1 à 4 : la maladie, le contexte, la structure du modèle et ses

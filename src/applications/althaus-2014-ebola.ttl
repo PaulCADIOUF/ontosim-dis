@@ -7,7 +7,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 
-#    Couche 5, application : le modele d'Althaus (2014), decrit avec le vocabulaire d'OntoSim-Dis.
+#    Application : le modele d'Althaus (2014), decrit avec le vocabulaire d'OntoSim-Dis.
 #    L'article ajuste un meme modele SEIR a trois pays. On decrit donc trois modeles, un par pays.
 #    Ils partagent la description de la maladie et la structure, et gardent chacun leurs valeurs.
 #    Toutes les valeurs viennent de l'article, sauf quand une autre source est indiquee.

@@ -1,6 +1,6 @@
 # Applications
 
-La couche 5 d'OntoSim-Dis : un fichier par cas étudié. Chaque application décrit un modèle publié avec le vocabulaire des couches 1 à 4 : la maladie, le contexte, la structure du modèle et ses paramètres. Elle ne crée aucun terme. Chaque valeur reprise d'une publication porte sa source, avec `dcterms:source`.
+Les applications d'OntoSim-Dis : un fichier par cas étudié. Elles ne font pas partie de l'ontologie : chaque application décrit un modèle publié avec le vocabulaire des quatre couches : la maladie, le contexte, la structure du modèle et ses paramètres. Elle ne crée aucun terme. Chaque valeur reprise d'une publication porte sa source, avec `dcterms:source`.
 
 | Fichier | Le cas | Source |
 |---|---|---|

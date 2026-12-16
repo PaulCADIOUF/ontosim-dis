@@ -200,7 +200,7 @@ Ajouter `skos:exactMatch osdi:hasAuthor` sur `ds:hasAuthor`.
 
 **Rien à reconstruire maintenant.** Ces éléments restent dans l'ancien fichier, qui sert
 d'archive. Ils seront repris quand la décision D2 sera prise, dans un fichier
-`layer2-recomposition` que la couche 5 importera.
+`layer2-recomposition` que les applications importeront.
 
 - **Compositions** : `ModelComposition` et ses 4 sous-classes ; `combinesModel`, `hasComposition`
 - **Synchronisation** : `SynchronizationRule` et ses 3 sous-classes ; `hasSynchronizationRule`, `syncInterface`
@@ -243,7 +243,7 @@ des modèles publiés ; il ne passe pas par la recomposition.
 | 3A | Ajouter une classe `AgentBasedModel ⊑ SimulationModel` (aujourd'hui, seul le type `AGENT_BASED` existait) | Fait. |
 | 3 | **Question ouverte majeure** : aucune couche ne couvre les modèles à événements discrets, alors que c'est le paradigme de JaDES et d'OSDi (`DiscreteEventSimulationModel`). | Une couche 3C a été construite, puis retirée le 9 octobre 2026 ; son retour reste à décider. |
 | 4-core | `HealthStateTransition ⊑ TransitionComponent`, et ses propriétés `hasSourceState`/`hasTargetState` deviennent des spécialisations de celles de la couche 2. | **Écarté** (décision D18) : la transition d'état de santé reste une connaissance, reliée aux modèles par les ponts (D14). `hasSourceHealthState` et `hasTargetHealthState` sont des propriétés distinctes. |
-| 5 | En suspens avec la recomposition. | La couche 5 contiendra les applications, un fichier par cas étudié ; la recomposition aura son propre module. |
+| Applications | En suspens avec la recomposition. | Les applications, hors de l'ontologie, auront un fichier par cas étudié ; la recomposition aura son propre module. |
 
 ---
 

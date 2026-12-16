@@ -358,7 +358,7 @@ cohérents. Le module OGMS n'a aucun avertissement. 4-Core en a huit, « propri�
 utilisée » : `dependsOnAttribute`, `detects`, `hasEndAge`, `hasOnsetAge`,
 `realisesDeterminant`, `representsHealthState`, `representsStateTransition`,
 `supersedesHealthState`. Ils sont attendus : ces propriétés servent quand on décrit une
-maladie ou un modèle précis, ce que feront les fichiers de la couche 5.
+maladie ou un modèle précis, ce que feront les applications.
 
 Pour reproduire : `bash tools/audit_tout.sh`, depuis la racine du dépôt.
 

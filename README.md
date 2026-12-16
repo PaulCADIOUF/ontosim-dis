@@ -18,7 +18,7 @@ Université Assane Seck de Ziguinchor, LI3 laboratory.
 | Folder | Contents |
 |---|---|
 | `src/ontology/` | the 10 modules of the ontology and the umbrella file that brings them together, in Turtle |
-| `src/applications/` | the layer 5 applications: one file per case study, described with the vocabulary of the ontology |
+| `src/applications/` | the applications, outside the ontology:: one file per case study, described with the vocabulary of the ontology |
 | `tests/` | test cases to open with the ontology, and in `tests/requetes/` the SPARQL queries for the competency questions |
 | `tools/` | the verification scripts |
 | `docs/` | the design documents |

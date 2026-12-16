@@ -7,7 +7,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 
-#    Couche 5, application : le modele multi-agents de Hunter et al. (2018), decrit avec le vocabulaire d'OntoSim-Dis.
+#    Application : le modele multi-agents de Hunter et al. (2018), decrit avec le vocabulaire d'OntoSim-Dis.
 #    La rougeole dans la ville de Schull, dans l'ouest du comte de Cork, en Irlande. Une epidemie reelle, en 2012,
 #    sert a la comparaison.
 #    L'article simule aussi 32 autres villes irlandaises, 200 fois chacune, avec la couverture vaccinale de toute

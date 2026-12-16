@@ -7,7 +7,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
 
-#    Couche 5, application : le modele de Roques et al. (2020), decrit avec le vocabulaire d'OntoSim-Dis.
+#    Application : le modele de Roques et al. (2020), decrit avec le vocabulaire d'OntoSim-Dis.
 #    Un modele SIRD du COVID-19 en France, pendant le confinement du printemps 2020.
 #    Toutes les valeurs viennent de l'article, sauf quand une autre source est indiquee.
 #    Trois valeurs estimees ne sont pas publiees dans l'article : elles sont decrites sans chiffre.

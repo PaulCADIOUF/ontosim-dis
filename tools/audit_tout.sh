@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Audite les 10 modules d'OntoSim-Dis, chacun avec les modules qu'il importe,
 # puis l'ombrelle avec les 10 modules : HermiT verifie alors toute l'ontologie.
-# Audite enfin chaque application de la couche 5, avec toute l'ontologie.
+# Audite enfin chaque application de src/applications/, avec toute l'ontologie.
 # A lancer depuis Git Bash, a la racine du depot :
 #     bash tools/audit_tout.sh
 #
