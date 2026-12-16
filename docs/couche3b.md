@@ -185,7 +185,7 @@ pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rappo
 | Code | Décision |
 |---|---|
 | D9 | La couche 3 ne décrit que des paradigmes. 33 classes → 9. |
-| D12 | \`SIR_Model\` et \`SEIR_Model\` quittent la couche 3 : ils combinent un paradigme et des états de santé. Révision (décembre 2026) : la couche 5 est devenue les applications, qui ne créent aucun terme ; si ces classes reviennent, elles iront dans un module de couche 4 mis à part, comme 4-Checks. |
+| D12 | `SIR_Model` et `SEIR_Model` quittent la couche 3 : ils combinent un paradigme et des états de santé. Révision (décembre 2026) : la couche 5 est devenue les applications, qui ne créent aucun terme ; si ces classes reviennent, elles iront dans un module de couche 4 mis à part, comme 4-Checks. |
 | — | Pas de `fromCompartment` ni `toCompartment` : doublons de la couche 2. |
 | — | Disjonction `ConstantRate` ⊥ `CompartmentDependentRate` : garde-fou vérifié. |
 | — | Parents explicites conservés sur les deux classes définies, de façon cohérente avec 3A. |
