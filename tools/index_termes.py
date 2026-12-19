@@ -22,10 +22,10 @@ from rdflib import Graph, OWL, RDF, RDFS, URIRef
 
 # Les modules connus, dans l'ordre des couches, avec le nom court employé dans l'index
 MODULES = [
-    ("layer1_foundational.ttl", "Couche 1"),
-    ("layer2_modsim.ttl", "Couche 2"),
-    ("layer3a_mas.ttl", "Couche 3A"),
-    ("layer3b_equations.ttl", "Couche 3B"),
+    ("layer1_foundational.ttl", "1-Foundational"),
+    ("layer2_modsim.ttl", "2-ModSim"),
+    ("layer3a_mas.ttl", "3A-AgentBased"),
+    ("layer3b_equations.ttl", "3B-Compartmental"),
     ("layer4-ogms.ttl", "4-OGMS"),
     ("layer4_core.ttl", "4-Core"),
     ("layer4_infectious.ttl", "4-Infectious"),

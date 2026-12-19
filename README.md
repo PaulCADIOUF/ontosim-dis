@@ -25,19 +25,21 @@ Université Assane Seck de Ziguinchor, LI3 laboratory.
 
 ## The modules
 
-| File | Contents | Imports |
-|---|---|---|
-| `layer1_foundational.ttl` | terms reused from BFO, RO and IAO | — |
-| `layer2_modsim.ttl` | modeling and simulation, common to all types of models | layer 1 |
-| `layer3a_mas.ttl` | agent-based models | layer 2 |
-| `layer3b_equations.ttl` | compartmental models | layer 2 |
-| `layer4-ogms.ttl` | terms reused from OGMS | layer 1 |
-| `layer4_core.ttl` | the disease: health states, transitions, determinants | layer 2, OGMS |
-| `layer4_infectious.ttl` | infectious diseases: pathogen, transmission route, reservoir | 4-Core |
-| `layer4-context.ttl` | context: population, region, climate, health infrastructure | layer 2 |
-| `layer4-checks.ttl` | checks between the disease and the models: static approximations | 3A, 3B, 4-Core |
-| `layer4-transfer.ttl` | change of context: parameters to re-estimate, to replace or to recalculate | 4-Context |
-| `ontosim-dis.ttl` | the complete ontology: no terms of its own, only the metadata of the whole | the 10 modules |
+The ontology has four layers, numbered from 1 to 4. Each module belongs to one layer, and its name begins with the number of that layer. File names and IRIs do not change: the IRI of 2-ModSim, for example, is still `https://w3id.org/ontosim-dis/layer2`.
+
+| Module | File | Contents | Imports |
+|---|---|---|---|
+| 1-Foundational | `layer1_foundational.ttl` | terms reused from BFO, RO and IAO | — |
+| 2-ModSim | `layer2_modsim.ttl` | modeling and simulation, common to all types of models | 1-Foundational |
+| 3A-AgentBased | `layer3a_mas.ttl` | agent-based models | 2-ModSim |
+| 3B-Compartmental | `layer3b_equations.ttl` | compartmental models | 2-ModSim |
+| 4-OGMS | `layer4-ogms.ttl` | terms reused from OGMS | 1-Foundational |
+| 4-Core | `layer4_core.ttl` | the disease: health states, transitions, determinants | 2-ModSim, 4-OGMS |
+| 4-Infectious | `layer4_infectious.ttl` | infectious diseases: pathogen, transmission route, reservoir | 4-Core |
+| 4-Context | `layer4-context.ttl` | context: population, region, climate, health infrastructure | 2-ModSim |
+| 4-Checks | `layer4-checks.ttl` | checks between the disease and the models: static approximations | 3A-AgentBased, 3B-Compartmental, 4-Core |
+| 4-Transfer | `layer4-transfer.ttl` | change of context: parameters to re-estimate, to replace or to recalculate | 4-Context |
+| — | `ontosim-dis.ttl` | the complete ontology: no terms of its own, only the metadata of the whole | the 10 modules |
 
 ## Opening the ontology
 
