@@ -10,20 +10,20 @@
 @base <https://w3id.org/ontosim-dis#> .
 
 <https://w3id.org/ontosim-dis/layer3b> rdf:type owl:Ontology ;
-                                        owl:versionIRI <https://w3id.org/ontosim-dis/layer3b/1.4> ;
-                                        owl:imports <https://w3id.org/ontosim-dis/layer2/1.4> ;
+                                        owl:versionIRI <https://w3id.org/ontosim-dis/layer3b/1.5> ;
+                                        owl:imports <https://w3id.org/ontosim-dis/layer2/1.5> ;
                                         dcterms:created "2026" ;
                                         dcterms:creator "Paul Cheikh Anta DIOUF" ;
                                         dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                         rdfs:comment """For this type of model, we divide the population into compartments, and the flows between these compartments are governed by rates.
 They are usually expressed as differential equations.
-Reminder: This layer contains no medical content."""@en ,
+Reminder: this module contains no medical content."""@en ,
                                                      """Pour ce type de modèle, nous divisons la population en compartiments, et les flux entre ces compartiments sont gouvernés par des taux.
 La plupart du temps, ils sont exprimés en équations différentielles.
-Rappel : cette couche ne contient aucun contenu médical."""@fr ;
-                                        rdfs:label "OntoSim-Dis Couche 3B - Paradigme compartimental et à équations"@fr ,
-                                                   "OntoSim-Dis Layer 3B - Compartmental and equation-based paradigm"@en ;
-                                        owl:versionInfo "1.4" .
+Rappel : ce module ne contient aucun contenu médical."""@fr ;
+                                        rdfs:label "OntoSim-Dis 3B-Compartmental - Paradigme compartimental et à équations"@fr ,
+                                                   "OntoSim-Dis 3B-Compartmental - Compartmental and equation-based paradigm"@en ;
+                                        owl:versionInfo "1.5" .
 
 #################################################################
 #    Object Properties

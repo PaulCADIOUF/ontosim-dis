@@ -8,15 +8,15 @@
       "fr" : "OntoSim-Dis : une ontologie des modèles de simulation des maladies"
     },
     "iri" : "https://w3id.org/ontosim-dis",
-    "version" : "1.4",
+    "version" : "1.5",
     "author" : [ "Paul Cheikh Anta DIOUF" ],
     "labels" : {
       "en" : "OntoSim-Dis - complete ontology",
       "fr" : "OntoSim-Dis - ontologie complète"
     },
     "comments" : {
-      "en" : "The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.\nIts central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling.",
-      "fr" : "L'ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l'ensemble.\nSa distinction centrale porte sur le risque : le risque d'une transition dépend-il de l'effectif d'une catégorie d'individus, comme dans une maladie transmissible, ou seulement de l'individu ? On décrit un modèle et la maladie qu'il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage."
+      "en" : "The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.\nThe ten modules are arranged in four layers, and each layer answers one question. Layer 1 (what exists?): 1-Foundational. Layer 2 (how do we model?): 2-ModSim. Layer 3 (which paradigm?): 3A-AgentBased and 3B-Compartmental. Layer 4 (what do we model?): 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks and 4-Transfer. The name of each module begins with the number of its layer.\nIts central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling.",
+      "fr" : "L'ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l'ensemble.\nLes dix modules sont rangés en quatre couches, et chaque couche répond à une question. Couche 1 (qu'est-ce qui existe ?) : 1-Foundational. Couche 2 (comment modélise-t-on ?) : 2-ModSim. Couche 3 (avec quel paradigme ?) : 3A-AgentBased et 3B-Compartmental. Couche 4 (que modélise-t-on ?) : 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks et 4-Transfer. Le nom de chaque module commence par le numéro de sa couche.\nSa distinction centrale porte sur le risque : le risque d'une transition dépend-il de l'effectif d'une catégorie d'individus, comme dans une maladie transmissible, ou seulement de l'individu ? On décrit un modèle et la maladie qu'il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage."
     },
     "other" : {
       "license" : [ {
@@ -63,18 +63,18 @@
       "versionInfo" : [ {
         "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "1.4",
+        "value" : "1.5",
         "type" : "label"
       } ],
       "title" : [ {
         "identifier" : "title",
-        "language" : "fr",
-        "value" : "OntoSim-Dis : une ontologie des modèles de simulation des maladies",
+        "language" : "en",
+        "value" : "OntoSim-Dis: an ontology of disease simulation models",
         "type" : "label"
       }, {
         "identifier" : "title",
-        "language" : "en",
-        "value" : "OntoSim-Dis: an ontology of disease simulation models",
+        "language" : "fr",
+        "value" : "OntoSim-Dis : une ontologie des modèles de simulation des maladies",
         "type" : "label"
       } ]
     }
@@ -162,13 +162,13 @@
     "id" : "113",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "126",
+    "id" : "129",
     "type" : "owl:Class"
   }, {
     "id" : "136",
     "type" : "owl:Class"
   }, {
-    "id" : "127",
+    "id" : "130",
     "type" : "owl:Class"
   }, {
     "id" : "2",
@@ -183,7 +183,7 @@
     "id" : "151",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "130",
+    "id" : "133",
     "type" : "owl:Class"
   }, {
     "id" : "155",
@@ -210,10 +210,10 @@
     "id" : "98",
     "type" : "owl:Class"
   }, {
-    "id" : "187",
+    "id" : "189",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "189",
+    "id" : "187",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "37",
@@ -255,7 +255,7 @@
     "id" : "229",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "96",
+    "id" : "94",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "234",
@@ -411,10 +411,10 @@
     "id" : "381",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "153",
+    "id" : "131",
     "type" : "owl:Class"
   }, {
-    "id" : "128",
+    "id" : "153",
     "type" : "owl:Class"
   }, {
     "id" : "231",
@@ -456,7 +456,7 @@
     "id" : "296",
     "type" : "owl:Class"
   }, {
-    "id" : "133",
+    "id" : "128",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "441",
@@ -495,10 +495,10 @@
     "id" : "170",
     "type" : "owl:Class"
   }, {
-    "id" : "129",
+    "id" : "132",
     "type" : "owl:Class"
   }, {
-    "id" : "132",
+    "id" : "127",
     "type" : "owl:Class"
   }, {
     "id" : "6",
@@ -561,10 +561,10 @@
     "id" : "71",
     "type" : "owl:Class"
   }, {
-    "id" : "233",
+    "id" : "43",
     "type" : "owl:Class"
   }, {
-    "id" : "43",
+    "id" : "233",
     "type" : "owl:Class"
   }, {
     "id" : "156",
@@ -582,7 +582,7 @@
     "id" : "483",
     "type" : "owl:intersectionOf"
   }, {
-    "id" : "95",
+    "id" : "93",
     "type" : "owl:Class"
   }, {
     "id" : "194",
@@ -675,10 +675,10 @@
     "id" : "111",
     "type" : "owl:Class"
   }, {
-    "id" : "369",
+    "id" : "246",
     "type" : "owl:Class"
   }, {
-    "id" : "246",
+    "id" : "369",
     "type" : "owl:Class"
   }, {
     "id" : "413",
@@ -732,7 +732,7 @@
     "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "93",
+    "id" : "96",
     "type" : "owl:Class"
   }, {
     "id" : "317",
@@ -865,8 +865,8 @@
       }
     } ],
     "comment" : {
-      "en" : "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of layers 3A and 3B (agents, compartments): a compartmental model may be deterministic or stochastic.",
-      "fr" : "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des couches 3A et 3B (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."
+      "en" : "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of modules 3A-AgentBased and 3B-Compartmental (agents, compartments): a compartmental model may be deterministic or stochastic.",
+      "fr" : "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des modules 3A-AgentBased et 3B-Compartmental (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."
     },
     "id" : "46",
     "superClasses" : [ "47" ]
@@ -1040,13 +1040,13 @@
       "IRI-based" : "BFO_0000002",
       "en" : "continuant"
     },
-    "subClasses" : [ "128", "129", "130" ],
+    "subClasses" : [ "131", "132", "133" ],
     "comment" : {
       "en" : "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity."
     },
     "attributes" : [ "external" ],
-    "id" : "126",
-    "superClasses" : [ "127" ]
+    "id" : "129",
+    "superClasses" : [ "130" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000003",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1080,7 +1080,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "136",
-    "superClasses" : [ "127" ]
+    "superClasses" : [ "130" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000001",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1108,12 +1108,12 @@
       "IRI-based" : "BFO_0000001",
       "en" : "entity"
     },
-    "subClasses" : [ "126", "136" ],
+    "subClasses" : [ "129", "136" ],
     "comment" : {
       "en" : "An entity is anything that exists or has existed or will exist."
     },
     "attributes" : [ "external" ],
-    "id" : "127"
+    "id" : "130"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#MovementRestriction",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -1185,8 +1185,8 @@
       "en" : "b is an independent continuant = Def. b is a continuant which is such that there is no c and no t such that b s-depends_on c at t."
     },
     "attributes" : [ "external" ],
-    "id" : "130",
-    "superClasses" : [ "126" ]
+    "id" : "133",
+    "superClasses" : [ "129" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#StaticApproximationAgentTransition",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -1225,7 +1225,7 @@
       "IRI-based" : "SimulationKnowledgeArtifact",
       "en" : "SimulationKnowledgeArtifact"
     },
-    "subClasses" : [ "159", "42", "160", "161", "111", "162", "163", "164", "106", "165", "99", "72", "166", "167", "168", "65", "46", "169", "157", "93", "170", "171", "172", "173", "132", "9", "98", "25", "117", "150", "100", "31" ],
+    "subClasses" : [ "159", "42", "160", "161", "111", "162", "163", "164", "106", "165", "99", "72", "166", "167", "168", "65", "46", "169", "157", "96", "170", "171", "172", "173", "127", "9", "98", "25", "117", "150", "100", "31" ],
     "comment" : {
       "en" : "Information artifact carrying knowledge used to build, describe, or execute a simulation model.",
       "fr" : "Artefact d'information portant une connaissance utilisée pour construire, décrire ou exécuter un modèle de simulation."
@@ -1361,14 +1361,14 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#double",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "187",
+    "id" : "189",
     "label" : {
       "IRI-based" : "double"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#double",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "189",
+    "id" : "187",
     "label" : {
       "IRI-based" : "double"
     }
@@ -1564,7 +1564,7 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#double",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "96",
+    "id" : "94",
     "label" : {
       "IRI-based" : "double"
     }
@@ -2272,17 +2272,6 @@
     "id" : "381",
     "superClasses" : [ "119" ]
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000141",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "BFO_0000141",
-      "en" : "immaterial entity"
-    },
-    "attributes" : [ "external" ],
-    "id" : "153",
-    "superClasses" : [ "130" ]
-  }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000020",
     "baseIri" : "http://purl.obolibrary.org/obo",
     "instances" : 0,
@@ -2303,8 +2292,19 @@
       "en" : "b is a specifically dependent continuant = Def. b is a continuant & there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence."
     },
     "attributes" : [ "external" ],
-    "id" : "128",
-    "superClasses" : [ "126" ]
+    "id" : "131",
+    "superClasses" : [ "129" ]
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000141",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "BFO_0000141",
+      "en" : "immaterial entity"
+    },
+    "attributes" : [ "external" ],
+    "id" : "153",
+    "superClasses" : [ "133" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#TropicalClimate",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -2318,7 +2318,7 @@
       "fr" : "Climat chaud et humide, favorable à de nombreux vecteurs."
     },
     "id" : "231",
-    "superClasses" : [ "132" ]
+    "superClasses" : [ "127" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#CompartmentDependentRate",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -2522,7 +2522,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "269",
-    "superClasses" : [ "128" ]
+    "superClasses" : [ "131" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/BFO_0000015",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -2567,11 +2567,11 @@
     },
     "attributes" : [ "external" ],
     "id" : "296",
-    "superClasses" : [ "128" ]
+    "superClasses" : [ "131" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#double",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "133",
+    "id" : "128",
     "label" : {
       "IRI-based" : "double"
     }
@@ -2596,7 +2596,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "154",
-    "superClasses" : [ "130" ]
+    "superClasses" : [ "133" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#double",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -2613,7 +2613,7 @@
     }
   }, {
     "instances" : 0,
-    "union" : [ "72", "150", "169", "132" ],
+    "union" : [ "72", "150", "169", "127" ],
     "attributes" : [ "anonymous", "union" ],
     "id" : "443"
   }, {
@@ -2672,7 +2672,7 @@
       "fr" : "Climat sec à faibles précipitations."
     },
     "id" : "236",
-    "superClasses" : [ "132" ]
+    "superClasses" : [ "127" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#CoupledDiseaseKnowledge",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -2761,8 +2761,8 @@
       "en" : "b is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities."
     },
     "attributes" : [ "external" ],
-    "id" : "129",
-    "superClasses" : [ "126" ]
+    "id" : "132",
+    "superClasses" : [ "129" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#Climate",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -2776,7 +2776,7 @@
       "en" : "Climatic conditions influencing disease transmission. Decisive for vector-borne and water-borne diseases, where temperature and humidity govern the life cycle of the vector or of the intermediate host.",
       "fr" : "Conditions climatiques influençant la transmission des maladies. Déterminantes pour les maladies à vecteur et à transmission hydrique, où température et humidité gouvernent le cycle de vie du vecteur ou de l'hôte intermédiaire."
     },
-    "id" : "132",
+    "id" : "127",
     "superClasses" : [ "47" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#SchoolClosure",
@@ -3127,20 +3127,6 @@
     "id" : "71",
     "superClasses" : [ "72" ]
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#TemperateClimate",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "TemperateClimate",
-      "en" : "TemperateClimate"
-    },
-    "comment" : {
-      "en" : "Climate with marked seasons and moderate temperatures.",
-      "fr" : "Climat à saisons marquées et températures modérées."
-    },
-    "id" : "233",
-    "superClasses" : [ "132" ]
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#EnvironmentModel",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "instances" : 0,
@@ -3154,6 +3140,20 @@
     },
     "id" : "43",
     "superClasses" : [ "41" ]
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#TemperateClimate",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "TemperateClimate",
+      "en" : "TemperateClimate"
+    },
+    "comment" : {
+      "en" : "Climate with marked seasons and moderate temperatures.",
+      "fr" : "Climat à saisons marquées et températures modérées."
+    },
+    "id" : "233",
+    "superClasses" : [ "127" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#AttributeDrivenTransition",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -3249,7 +3249,7 @@
       "en" : "A rate that does not depend on the current content of any compartment. Individual determinant. 'Constant' means here independent of the compartments, not fixed in time: a seasonal rate that reads no compartment is also a ConstantRate. It is then declared as such, and its value is written with rateExpression, since rateConstantValue only gives a fixed value.",
       "fr" : "Taux qui ne dépend du contenu courant d'aucun compartiment. Déterminant individuel. « Constant » veut dire ici indépendant des compartiments, et non fixe dans le temps : un taux saisonnier qui ne lit aucun compartiment est aussi un ConstantRate. On le déclare alors comme tel, et sa valeur s'écrit avec rateExpression, car rateConstantValue ne donne qu'une valeur fixe."
     },
-    "id" : "95",
+    "id" : "93",
     "superClasses" : [ "109" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#CoupledTransition",
@@ -3696,7 +3696,7 @@
       "IRI-based" : "RateSpecification",
       "en" : "RateSpecification"
     },
-    "subClasses" : [ "367", "95" ],
+    "subClasses" : [ "367", "93" ],
     "comment" : {
       "en" : "The way the rate of a flow is determined.",
       "fr" : "Façon dont le taux d'un flux est déterminé."
@@ -3747,13 +3747,13 @@
     "annotations" : {
       "IAO_0000116" : [ {
         "identifier" : "IAO_0000116",
-        "language" : "fr",
-        "value" : "Superclasse directe de dsim:SimulationKnowledgeArtifact (Couche 2). Regroupe tous les artefacts informationnels de l'ontologie",
+        "language" : "en",
+        "value" : "Direct superclass of dsim:SimulationKnowledgeArtifact (layer 2). Groups all informational artifacts of the ontology.",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000116",
-        "language" : "en",
-        "value" : "Direct superclass of dsim:SimulationKnowledgeArtifact (Layer 2). Groups all informational artifacts of the ontology.",
+        "language" : "fr",
+        "value" : "Superclasse directe de dsim:SimulationKnowledgeArtifact (couche 2). Regroupe tous les artefacts informationnels de l'ontologie",
         "type" : "label"
       } ]
     },
@@ -3767,7 +3767,7 @@
     },
     "attributes" : [ "external" ],
     "id" : "158",
-    "superClasses" : [ "129" ]
+    "superClasses" : [ "132" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#ProbabilityDistribution",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -3792,6 +3792,21 @@
     "id" : "111",
     "superClasses" : [ "47" ]
   }, {
+    "iri" : "http://purl.obolibrary.org/obo/OGMS_0000063",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "OGMS_0000063",
+      "en" : "disease course"
+    },
+    "subClasses" : [ "529", "413", "416", "421" ],
+    "comment" : {
+      "en" : "The totality of all processes through which a given disease instance is realized."
+    },
+    "attributes" : [ "external" ],
+    "id" : "246",
+    "superClasses" : [ "36" ]
+  }, {
     "iri" : "https://w3id.org/ontosim-dis#ScreeningIntervention",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "instances" : 0,
@@ -3813,21 +3828,6 @@
     },
     "id" : "369",
     "superClasses" : [ "15" ]
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/OGMS_0000063",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "label" : {
-      "IRI-based" : "OGMS_0000063",
-      "en" : "disease course"
-    },
-    "subClasses" : [ "529", "413", "416", "421" ],
-    "comment" : {
-      "en" : "The totality of all processes through which a given disease instance is realized."
-    },
-    "attributes" : [ "external" ],
-    "id" : "246",
-    "superClasses" : [ "36" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/OGMS_0000064",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -4122,7 +4122,7 @@
       "en" : "States whether the model can be retuned for several diseases or was built for one. Closed list. This is the criterion that decides whether a model is reusable elsewhere.",
       "fr" : "Dit si le modèle est réglable pour plusieurs maladies ou construit pour une seule. Liste fermée. C'est le critère qui décide si un modèle est réutilisable ailleurs."
     },
-    "id" : "93",
+    "id" : "96",
     "superClasses" : [ "47" ]
   }, {
     "iri" : "https://w3id.org/ontosim-dis#UniformDistribution",
@@ -4275,10 +4275,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "92",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "94",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "95",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "97",
     "type" : "owl:objectProperty"
@@ -4310,7 +4310,7 @@
     "id" : "124",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "131",
+    "id" : "126",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "134",
@@ -4592,17 +4592,17 @@
     "id" : "338",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "336",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "339",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "340",
+    "id" : "336",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "341",
+    "id" : "340",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "341",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "342",
     "type" : "owl:datatypeProperty"
@@ -4662,10 +4662,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "361",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "362",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "363",
     "type" : "owl:objectProperty"
@@ -5037,10 +5037,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "501",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "502",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "503",
     "type" : "owl:objectProperty"
@@ -5343,10 +5343,10 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "606",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "607",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "608",
     "type" : "owl:objectProperty"
@@ -5604,9 +5604,24 @@
     "attributes" : [ "datatype" ],
     "id" : "89"
   }, {
+    "iri" : "https://w3id.org/ontosim-dis#rateConstantValue",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "94",
+    "label" : {
+      "IRI-based" : "rateConstantValue",
+      "en" : "rateConstantValue"
+    },
+    "domain" : "93",
+    "comment" : {
+      "en" : "Value of a constant rate, per day.",
+      "fr" : "Valeur d'un taux constant, par jour."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "92"
+  }, {
     "iri" : "https://w3id.org/ontosim-dis#hasModelScope",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "93",
+    "range" : "96",
     "label" : {
       "IRI-based" : "hasModelScope",
       "en" : "hasModelScope"
@@ -5617,22 +5632,7 @@
       "fr" : "Dit si le modèle est général ou spécifique. Fonctionnelle : un modèle est l'un ou l'autre, pas les deux."
     },
     "attributes" : [ "functional", "object" ],
-    "id" : "92"
-  }, {
-    "iri" : "https://w3id.org/ontosim-dis#rateConstantValue",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "96",
-    "label" : {
-      "IRI-based" : "rateConstantValue",
-      "en" : "rateConstantValue"
-    },
-    "domain" : "95",
-    "comment" : {
-      "en" : "Value of a constant rate, per day.",
-      "fr" : "Valeur d'un taux constant, par jour."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "94"
+    "id" : "95"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#isGovernedBy",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -5727,18 +5727,18 @@
   }, {
     "iri" : "https://w3id.org/ontosim-dis#avgHumidity",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "133",
+    "range" : "128",
     "label" : {
       "IRI-based" : "avgHumidity",
       "en" : "avgHumidity"
     },
-    "domain" : "132",
+    "domain" : "127",
     "comment" : {
       "en" : "Average relative humidity as a percentage.",
       "fr" : "Humidité relative moyenne en pourcentage."
     },
     "attributes" : [ "datatype" ],
-    "id" : "131"
+    "id" : "126"
   }, {
     "range" : "117",
     "domain" : "135",
@@ -5850,24 +5850,9 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "185"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#timeStepInDays",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "187",
-    "label" : {
-      "IRI-based" : "timeStepInDays",
-      "en" : "timeStepInDays"
-    },
-    "domain" : "161",
-    "comment" : {
-      "en" : "Duration of one simulation step in days",
-      "fr" : "Durée d'un pas de simulation en jours"
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "186"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#upperLimitParameter",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "189",
+    "range" : "187",
     "label" : {
       "IRI-based" : "upperLimitParameter",
       "en" : "upperLimitParameter"
@@ -5879,6 +5864,21 @@
       "fr" : "Borne supérieure d'une loi uniforme."
     },
     "attributes" : [ "datatype" ],
+    "id" : "186"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#timeStepInDays",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "189",
+    "label" : {
+      "IRI-based" : "timeStepInDays",
+      "en" : "timeStepInDays"
+    },
+    "domain" : "161",
+    "comment" : {
+      "en" : "Duration of one simulation step in days",
+      "fr" : "Durée d'un pas de simulation en jours"
+    },
+    "attributes" : [ "datatype" ],
     "id" : "188"
   }, {
     "range" : "47",
@@ -5888,7 +5888,7 @@
   }, {
     "iri" : "http://purl.obolibrary.org/obo/RO_0000057",
     "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "126",
+    "range" : "129",
     "label" : {
       "IRI-based" : "RO_0000057",
       "en" : "has participant"
@@ -6099,17 +6099,17 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "228"
   }, {
-    "range" : "132",
+    "range" : "127",
     "domain" : "231",
     "attributes" : [ "anonymous", "object" ],
     "id" : "230"
   }, {
-    "range" : "132",
+    "range" : "127",
     "domain" : "233",
     "attributes" : [ "anonymous", "object" ],
     "id" : "232"
   }, {
-    "range" : "132",
+    "range" : "127",
     "domain" : "236",
     "attributes" : [ "anonymous", "object" ],
     "id" : "235"
@@ -6190,7 +6190,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "261"
   }, {
-    "range" : "129",
+    "range" : "132",
     "domain" : "158",
     "attributes" : [ "anonymous", "object" ],
     "id" : "264"
@@ -6255,7 +6255,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "291"
   }, {
-    "range" : "128",
+    "range" : "131",
     "domain" : "269",
     "attributes" : [ "anonymous", "object" ],
     "id" : "292"
@@ -6275,7 +6275,7 @@
     "attributes" : [ "datatype" ],
     "id" : "293"
   }, {
-    "range" : "128",
+    "range" : "131",
     "domain" : "296",
     "attributes" : [ "anonymous", "object" ],
     "id" : "295"
@@ -6463,21 +6463,6 @@
     "attributes" : [ "object", "external" ],
     "id" : "335"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#modelDescription",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "282",
-    "label" : {
-      "IRI-based" : "modelDescription",
-      "en" : "modelDescription"
-    },
-    "domain" : "31",
-    "comment" : {
-      "en" : "Free-text description of the model.",
-      "fr" : "Description libre du modèle."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "337"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#lowerLimitParameter",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "302",
@@ -6492,21 +6477,22 @@
       "fr" : "Borne inférieure d'une loi uniforme."
     },
     "attributes" : [ "datatype" ],
-    "id" : "338"
+    "id" : "337"
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/BFO_0000055",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "range" : "269",
+    "iri" : "https://w3id.org/ontosim-dis#modelDescription",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "282",
     "label" : {
-      "IRI-based" : "BFO_0000055",
-      "en" : "realizes"
+      "IRI-based" : "modelDescription",
+      "en" : "modelDescription"
     },
-    "domain" : "36",
+    "domain" : "31",
     "comment" : {
-      "en" : "Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process"
+      "en" : "Free-text description of the model.",
+      "fr" : "Description libre du modèle."
     },
-    "attributes" : [ "object", "external" ],
-    "id" : "336"
+    "attributes" : [ "datatype" ],
+    "id" : "338"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#quantifiedBy",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -6523,20 +6509,19 @@
     "attributes" : [ "object" ],
     "id" : "339"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasComponent",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "42",
+    "iri" : "http://purl.obolibrary.org/obo/BFO_0000055",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "range" : "269",
     "label" : {
-      "IRI-based" : "hasComponent",
-      "en" : "hasComponent"
+      "IRI-based" : "BFO_0000055",
+      "en" : "realizes"
     },
-    "domain" : "161",
+    "domain" : "36",
     "comment" : {
-      "en" : "Links a model structure to the components it contains.",
-      "fr" : "Lie une structure de modèle aux composants qu'elle contient."
+      "en" : "Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process"
     },
-    "attributes" : [ "object" ],
-    "id" : "340"
+    "attributes" : [ "object", "external" ],
+    "id" : "336"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#medianAge",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -6551,6 +6536,21 @@
       "fr" : "Âge médian de la population, en années."
     },
     "attributes" : [ "datatype" ],
+    "id" : "340"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#hasComponent",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "42",
+    "label" : {
+      "IRI-based" : "hasComponent",
+      "en" : "hasComponent"
+    },
+    "domain" : "161",
+    "comment" : {
+      "en" : "Links a model structure to the components it contains.",
+      "fr" : "Lie une structure de modèle aux composants qu'elle contient."
+    },
+    "attributes" : [ "object" ],
     "id" : "341"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#simulatorName",
@@ -6671,21 +6671,6 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "355"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasDiseaseCourseShape",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "246",
-    "label" : {
-      "IRI-based" : "hasDiseaseCourseShape",
-      "en" : "hasDiseaseCourseShape"
-    },
-    "domain" : "117",
-    "comment" : {
-      "en" : "Links a disease knowledge artifact to the dynamic shape of its course, as classified by OGMS. This shape constrains the structure of the model independently of the determinant: it says whether a return to health is possible, whether an absorbing state is required or whether progression is monotone.",
-      "fr" : "Lie une connaissance de maladie à la forme dynamique de son cours, telle que classifiée par OGMS. Cette forme contraint la structure du modèle indépendamment du déterminant : elle dit si un retour à l'état sain est possible, si un état absorbant est requis ou si la progression est monotone."
-    },
-    "attributes" : [ "object", "allValues" ],
-    "id" : "356"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#hasRiskFactor",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "173",
@@ -6697,6 +6682,21 @@
     "comment" : {
       "en" : "Links a disease knowledge artifact to its risk factors.",
       "fr" : "Lie une connaissance de maladie à ses facteurs de risque."
+    },
+    "attributes" : [ "object", "allValues" ],
+    "id" : "356"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#hasDiseaseCourseShape",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "246",
+    "label" : {
+      "IRI-based" : "hasDiseaseCourseShape",
+      "en" : "hasDiseaseCourseShape"
+    },
+    "domain" : "117",
+    "comment" : {
+      "en" : "Links a disease knowledge artifact to the dynamic shape of its course, as classified by OGMS. This shape constrains the structure of the model independently of the determinant: it says whether a return to health is possible, whether an absorbing state is required or whether progression is monotone.",
+      "fr" : "Lie une connaissance de maladie à la forme dynamique de son cours, telle que classifiée par OGMS. Cette forme contraint la structure du modèle indépendamment du déterminant : elle dit si un retour à l'état sain est possible, si un état absorbant est requis ou si la progression est monotone."
     },
     "attributes" : [ "object", "allValues" ],
     "id" : "357"
@@ -6747,21 +6747,6 @@
     "attributes" : [ "object" ],
     "id" : "360"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasEnvironmentModel",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "43",
-    "label" : {
-      "IRI-based" : "hasEnvironmentModel",
-      "en" : "hasEnvironmentModel"
-    },
-    "domain" : "175",
-    "comment" : {
-      "en" : "Links a model to the surroundings in which its agents evolve.",
-      "fr" : "Lie un modèle au milieu dans lequel ses agents évoluent."
-    },
-    "attributes" : [ "functional", "object" ],
-    "id" : "361"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#standardDeviationParameter",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "225",
@@ -6776,6 +6761,21 @@
       "fr" : "Écart type d'une loi normale"
     },
     "attributes" : [ "datatype" ],
+    "id" : "361"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#hasEnvironmentModel",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "43",
+    "label" : {
+      "IRI-based" : "hasEnvironmentModel",
+      "en" : "hasEnvironmentModel"
+    },
+    "domain" : "175",
+    "comment" : {
+      "en" : "Links a model to the surroundings in which its agents evolve.",
+      "fr" : "Lie un modèle au milieu dans lequel ses agents évoluent."
+    },
+    "attributes" : [ "functional", "object" ],
     "id" : "362"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#hasParadigm",
@@ -6816,22 +6816,22 @@
     "attributes" : [ "datatype" ],
     "id" : "364"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasClimate",
+    "iri" : "https://w3id.org/ontosim-dis#hasHealthInfrastructure",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "132",
+    "range" : "150",
     "label" : {
-      "IRI-based" : "hasClimate",
-      "en" : "hasClimate"
+      "IRI-based" : "hasHealthInfrastructure",
+      "en" : "hasHealthInfrastructure"
     },
     "domain" : "162",
     "comment" : {
-      "en" : "Links a context to its climatic conditions.",
-      "fr" : "Lie un contexte à ses conditions climatiques."
+      "en" : "Links a context to the health facilities available.",
+      "fr" : "Lie un contexte aux structures de santé disponibles."
     },
     "attributes" : [ "object", "allValues" ],
     "id" : "365"
   }, {
-    "range" : "95",
+    "range" : "93",
     "domain" : "367",
     "attributes" : [ "anonymous", "object" ],
     "id" : "366"
@@ -6856,17 +6856,17 @@
     "attributes" : [ "datatype" ],
     "id" : "370"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasHealthInfrastructure",
+    "iri" : "https://w3id.org/ontosim-dis#hasClimate",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "150",
+    "range" : "127",
     "label" : {
-      "IRI-based" : "hasHealthInfrastructure",
-      "en" : "hasHealthInfrastructure"
+      "IRI-based" : "hasClimate",
+      "en" : "hasClimate"
     },
     "domain" : "162",
     "comment" : {
-      "en" : "Links a context to the health facilities available.",
-      "fr" : "Lie un contexte aux structures de santé disponibles."
+      "en" : "Links a context to its climatic conditions.",
+      "fr" : "Lie un contexte à ses conditions climatiques."
     },
     "attributes" : [ "object", "allValues" ],
     "id" : "371"
@@ -7038,8 +7038,8 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "394"
   }, {
-    "range" : "173",
-    "domain" : "68",
+    "range" : "99",
+    "domain" : "173",
     "attributes" : [ "anonymous", "object" ],
     "id" : "395"
   }, {
@@ -7049,21 +7049,21 @@
     "id" : "396"
   }, {
     "range" : "99",
-    "domain" : "164",
+    "domain" : "98",
     "attributes" : [ "anonymous", "object" ],
     "id" : "397"
   }, {
-    "range" : "99",
-    "domain" : "173",
+    "range" : "164",
+    "domain" : "98",
     "attributes" : [ "anonymous", "object" ],
     "id" : "398"
   }, {
-    "range" : "173",
-    "domain" : "98",
+    "range" : "164",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "399"
   }, {
-    "range" : "99",
+    "range" : "173",
     "domain" : "98",
     "attributes" : [ "anonymous", "object" ],
     "id" : "400"
@@ -7114,12 +7114,12 @@
     "attributes" : [ "datatype" ],
     "id" : "403"
   }, {
-    "range" : "164",
-    "domain" : "98",
+    "range" : "99",
+    "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "404"
   }, {
-    "range" : "99",
+    "range" : "173",
     "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "405"
@@ -7145,12 +7145,12 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "407"
   }, {
-    "range" : "164",
+    "range" : "98",
     "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "408"
   }, {
-    "range" : "98",
+    "range" : "64",
     "domain" : "68",
     "attributes" : [ "anonymous", "object" ],
     "id" : "409"
@@ -7466,8 +7466,8 @@
     "attributes" : [ "object" ],
     "id" : "460"
   }, {
-    "range" : "64",
-    "domain" : "68",
+    "range" : "99",
+    "domain" : "164",
     "attributes" : [ "anonymous", "object" ],
     "id" : "461"
   }, {
@@ -7475,21 +7475,6 @@
     "domain" : "307",
     "attributes" : [ "anonymous", "object" ],
     "id" : "462"
-  }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasGeographicRegion",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "72",
-    "label" : {
-      "IRI-based" : "hasGeographicRegion",
-      "en" : "hasGeographicRegion"
-    },
-    "domain" : "162",
-    "comment" : {
-      "en" : "Links a context to the territories it covers.",
-      "fr" : "Lie un contexte aux territoires qu'il couvre."
-    },
-    "attributes" : [ "object" ],
-    "id" : "463"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#hasSourceState",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -7504,6 +7489,21 @@
       "fr" : "État de départ d'une transition."
     },
     "attributes" : [ "functional", "object" ],
+    "id" : "463"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#hasGeographicRegion",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "72",
+    "label" : {
+      "IRI-based" : "hasGeographicRegion",
+      "en" : "hasGeographicRegion"
+    },
+    "domain" : "162",
+    "comment" : {
+      "en" : "Links a context to the territories it covers.",
+      "fr" : "Lie un contexte aux territoires qu'il couvre."
+    },
+    "attributes" : [ "object" ],
     "id" : "464"
   }, {
     "range" : "310",
@@ -7638,28 +7638,13 @@
       "IRI-based" : "avgTemperature",
       "en" : "avgTemperature"
     },
-    "domain" : "132",
+    "domain" : "127",
     "comment" : {
       "en" : "Average annual temperature, in degrees Celsius.",
       "fr" : "Température moyenne annuelle, en degrés Celsius."
     },
     "attributes" : [ "datatype" ],
     "id" : "474"
-  }, {
-    "iri" : "https://w3id.org/ontosim-dis#executionStatus",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "51",
-    "label" : {
-      "IRI-based" : "executionStatus",
-      "en" : "executionStatus"
-    },
-    "domain" : "107",
-    "comment" : {
-      "en" : "State of the execution: pending, running, completed, failed.",
-      "fr" : "État de l'exécution : en attente, en cours, terminée, échouée."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "475"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#hasRefToICD",
     "baseIri" : "https://w3id.org/ontosim-dis",
@@ -7680,6 +7665,21 @@
     "comment" : {
       "en" : "ICD code of the disease. Follows the OSDi convention to ease alignment.",
       "fr" : "Code CIM de la maladie. Reprend la convention d'OSDi pour faciliter l'alignement."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "475"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#executionStatus",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "51",
+    "label" : {
+      "IRI-based" : "executionStatus",
+      "en" : "executionStatus"
+    },
+    "domain" : "107",
+    "comment" : {
+      "en" : "State of the execution: pending, running, completed, failed.",
+      "fr" : "État de l'exécution : en attente, en cours, terminée, échouée."
     },
     "attributes" : [ "datatype" ],
     "id" : "476"
@@ -7835,21 +7835,6 @@
     "attributes" : [ "functional", "object" ],
     "id" : "488"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#populationDensity",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "257",
-    "label" : {
-      "IRI-based" : "populationDensity",
-      "en" : "populationDensity"
-    },
-    "domain" : "169",
-    "comment" : {
-      "en" : "Density in inhabitants per square kilometre.",
-      "fr" : "Densité en habitants par kilomètre carré."
-    },
-    "attributes" : [ "datatype" ],
-    "id" : "489"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#numberOfRuns",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "267",
@@ -7861,6 +7846,21 @@
     "comment" : {
       "en" : "Number of repetitions of the execution, useful for stochastic models.",
       "fr" : "Nombre de répétitions de l'exécution, utile pour les modèles stochastiques."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "489"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#populationDensity",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "257",
+    "label" : {
+      "IRI-based" : "populationDensity",
+      "en" : "populationDensity"
+    },
+    "domain" : "169",
+    "comment" : {
+      "en" : "Density in inhabitants per square kilometre.",
+      "fr" : "Densité en habitants par kilomètre carré."
     },
     "attributes" : [ "datatype" ],
     "id" : "490"
@@ -8015,6 +8015,21 @@
     "attributes" : [ "object" ],
     "id" : "500"
   }, {
+    "iri" : "https://w3id.org/ontosim-dis#populationSize",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "260",
+    "label" : {
+      "IRI-based" : "populationSize",
+      "en" : "populationSize"
+    },
+    "domain" : "169",
+    "comment" : {
+      "en" : "Number of individuals in the population.",
+      "fr" : "Effectif de la population."
+    },
+    "attributes" : [ "datatype" ],
+    "id" : "501"
+  }, {
     "iri" : "https://w3id.org/ontosim-dis#hasEndAge",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "55",
@@ -8036,21 +8051,6 @@
       "fr" : "Lie un état de santé au paramètre donnant l'âge au-delà duquel un individu n'y est plus."
     },
     "attributes" : [ "functional", "object" ],
-    "id" : "501"
-  }, {
-    "iri" : "https://w3id.org/ontosim-dis#populationSize",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "260",
-    "label" : {
-      "IRI-based" : "populationSize",
-      "en" : "populationSize"
-    },
-    "domain" : "169",
-    "comment" : {
-      "en" : "Number of individuals in the population.",
-      "fr" : "Effectif de la population."
-    },
-    "attributes" : [ "datatype" ],
     "id" : "502"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#producesResult",
@@ -8089,7 +8089,7 @@
     "id" : "507"
   }, {
     "range" : "47",
-    "domain" : "93",
+    "domain" : "96",
     "attributes" : [ "anonymous", "object" ],
     "id" : "508"
   }, {
@@ -8115,7 +8115,7 @@
   }, {
     "iri" : "https://w3id.org/ontosim-dis#hasClimate",
     "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "132",
+    "range" : "127",
     "label" : {
       "IRI-based" : "hasClimate",
       "en" : "hasClimate"
@@ -8129,7 +8129,7 @@
     "id" : "513"
   }, {
     "range" : "47",
-    "domain" : "132",
+    "domain" : "127",
     "attributes" : [ "anonymous", "object" ],
     "id" : "514"
   }, {
@@ -8297,7 +8297,7 @@
     "id" : "535"
   }, {
     "range" : "109",
-    "domain" : "95",
+    "domain" : "93",
     "attributes" : [ "anonymous", "object" ],
     "id" : "536"
   }, {
@@ -8311,8 +8311,8 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "538"
   }, {
-    "range" : "127",
-    "domain" : "126",
+    "range" : "130",
+    "domain" : "129",
     "attributes" : [ "anonymous", "object" ],
     "id" : "539"
   }, {
@@ -8321,7 +8321,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "540"
   }, {
-    "range" : "127",
+    "range" : "130",
     "domain" : "136",
     "attributes" : [ "anonymous", "object" ],
     "id" : "541"
@@ -8331,7 +8331,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "542"
   }, {
-    "range" : "130",
+    "range" : "133",
     "domain" : "153",
     "attributes" : [ "anonymous", "object" ],
     "id" : "543"
@@ -8341,7 +8341,7 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "544"
   }, {
-    "range" : "130",
+    "range" : "133",
     "domain" : "154",
     "attributes" : [ "anonymous", "object" ],
     "id" : "545"
@@ -8396,8 +8396,8 @@
     "attributes" : [ "object" ],
     "id" : "553"
   }, {
-    "range" : "126",
-    "domain" : "128",
+    "range" : "129",
+    "domain" : "131",
     "attributes" : [ "anonymous", "object" ],
     "id" : "554"
   }, {
@@ -8406,8 +8406,8 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "555"
   }, {
-    "range" : "126",
-    "domain" : "129",
+    "range" : "129",
+    "domain" : "132",
     "attributes" : [ "anonymous", "object" ],
     "id" : "557"
   }, {
@@ -8416,8 +8416,8 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "558"
   }, {
-    "range" : "126",
-    "domain" : "130",
+    "range" : "129",
+    "domain" : "133",
     "attributes" : [ "anonymous", "object" ],
     "id" : "559"
   }, {
@@ -8673,8 +8673,8 @@
     "attributes" : [ "object", "external" ],
     "id" : "247"
   }, {
-    "range" : "129",
-    "domain" : "130",
+    "range" : "132",
+    "domain" : "133",
     "attributes" : [ "anonymous", "object" ],
     "id" : "586"
   }, {
@@ -8683,8 +8683,8 @@
     "attributes" : [ "anonymous", "object" ],
     "id" : "587"
   }, {
-    "range" : "129",
-    "domain" : "128",
+    "range" : "132",
+    "domain" : "131",
     "attributes" : [ "anonymous", "object" ],
     "id" : "588"
   }, {
@@ -8774,12 +8774,12 @@
     "id" : "595"
   }, {
     "range" : "136",
-    "domain" : "126",
+    "domain" : "129",
     "attributes" : [ "anonymous", "object" ],
     "id" : "596"
   }, {
-    "range" : "128",
-    "domain" : "130",
+    "range" : "131",
+    "domain" : "133",
     "attributes" : [ "anonymous", "object" ],
     "id" : "597"
   }, {
@@ -8919,21 +8919,6 @@
     "attributes" : [ "datatype" ],
     "id" : "605"
   }, {
-    "iri" : "https://w3id.org/ontosim-dis#hasRiskFactor",
-    "baseIri" : "https://w3id.org/ontosim-dis",
-    "range" : "173",
-    "label" : {
-      "IRI-based" : "hasRiskFactor",
-      "en" : "hasRiskFactor"
-    },
-    "domain" : "117",
-    "comment" : {
-      "en" : "Links a disease knowledge artifact to its risk factors.",
-      "fr" : "Lie une connaissance de maladie à ses facteurs de risque."
-    },
-    "attributes" : [ "object" ],
-    "id" : "606"
-  }, {
     "iri" : "https://w3id.org/ontosim-dis#behaviorExpression",
     "baseIri" : "https://w3id.org/ontosim-dis",
     "range" : "477",
@@ -8947,6 +8932,21 @@
       "fr" : "Expression textuelle de la règle de comportement."
     },
     "attributes" : [ "datatype" ],
+    "id" : "606"
+  }, {
+    "iri" : "https://w3id.org/ontosim-dis#hasRiskFactor",
+    "baseIri" : "https://w3id.org/ontosim-dis",
+    "range" : "173",
+    "label" : {
+      "IRI-based" : "hasRiskFactor",
+      "en" : "hasRiskFactor"
+    },
+    "domain" : "117",
+    "comment" : {
+      "en" : "Links a disease knowledge artifact to its risk factors.",
+      "fr" : "Lie une connaissance de maladie à ses facteurs de risque."
+    },
+    "attributes" : [ "object" ],
     "id" : "607"
   }, {
     "iri" : "https://w3id.org/ontosim-dis#hasContextKnowledge",

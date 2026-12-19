@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontosim-dis#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontosim-dis#","name":"OntoSim-Dis : une ontologie des modèles de simulation des maladies", "headline":"OntoSim-Dis représente les modèles de simulation des maladies : leur structure, leur paradigme, à compartiments ou multi-agents, leurs paramètres et leur exécution. Elle décrit aussi ce que chaque modèle représente : la maladie, avec ses états de santé, ses transitions et ce qui gouverne chaque transition, et le contexte pour lequel le modèle a été construit. Elle est centrée sur les maladies infectieuses : un module leur est consacré (agents pathogènes, hôtes, vecteurs, réservoirs, voies de transmission), au-dessus d'un noyau commun à toutes les maladies.", "dateReleased":"2026", "version":"1.4", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Paul Cheikh Anta DIOUF"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/ontosim-dis#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/ontosim-dis#","name":"OntoSim-Dis : une ontologie des modèles de simulation des maladies", "headline":"OntoSim-Dis représente les modèles de simulation des maladies : leur structure, leur paradigme, à compartiments ou multi-agents, leurs paramètres et leur exécution. Elle décrit aussi ce que chaque modèle représente : la maladie, avec ses états de santé, ses transitions et ce qui gouverne chaque transition, et le contexte pour lequel le modèle a été construit. Elle est centrée sur les maladies infectieuses : un module leur est consacré (agents pathogènes, hôtes, vecteurs, réservoirs, voies de transmission), au-dessus d'un noyau commun à toutes les maladies.", "dateReleased":"2026", "version":"1.5", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Paul Cheikh Anta DIOUF"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -71,16 +71,16 @@ $(function(){
 
 <dl>
 <dt>Cette version:</dt>
-<dd><a href="https://w3id.org/ontosim-dis/1.4">https://w3id.org/ontosim-dis/1.4</a></dd>
+<dd><a href="https://w3id.org/ontosim-dis/1.5">https://w3id.org/ontosim-dis/1.5</a></dd>
 <dt>R&eacute;vision:</dt>
-<dd>1.4</dd>
+<dd>1.5</dd>
 <dt>Auteurs:</dt>
 <dd>Paul Cheikh Anta DIOUF</dd>
 
 <dt>T&eacute;l&eacute;charger s&eacute;rialisation:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>Licence:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
 </dd><dt>Visualisation:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
-<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Citer en tant que:</dt>
-<dd>Paul Cheikh Anta DIOUF. OntoSim-Dis : une ontologie des modèles de simulation des maladies. Revision: 1.4. Retrieved from: https://w3id.org/ontosim-dis/1.4</dd>
+<dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd><dt>Citer en tant que:</dt>
+<dd>Paul Cheikh Anta DIOUF. OntoSim-Dis : une ontologie des modèles de simulation des maladies. Revision: 1.5. Retrieved from: https://w3id.org/ontosim-dis/1.5</dd>
 </dl>
 
 <a href="provenance/provenance-fr.html" target="_blank">Provenance de cette page</a><hr/>
@@ -1229,6 +1229,7 @@ Cette ontologie a les classes et propri&eacute;t&eacute;s suivantes.</span>
     <div id="description"><h2 id="desc" class="list">OntoSim-Dis - ontologie complète: Description <span class="backlink"> retour au <a href="#toc">sommaire</a></span></h2>
 
 <span class="markdown">L'ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l'ensemble.
+Les dix modules sont rangés en quatre couches, et chaque couche répond à une question. Couche 1 (qu'est-ce qui existe ?) : 1-Foundational. Couche 2 (comment modélise-t-on ?) : 2-ModSim. Couche 3 (avec quel paradigme ?) : 3A-AgentBased et 3B-Compartmental. Couche 4 (que modélise-t-on ?) : 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks et 4-Transfer. Le nom de chaque module commence par le numéro de sa couche.
 Sa distinction centrale porte sur le risque : le risque d'une transition dépend-il de l'effectif d'une catégorie d'individus, comme dans une maladie transmissible, ou seulement de l'individu ? On décrit un modèle et la maladie qu'il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage.</span></div>
    
 
@@ -3629,7 +3630,7 @@ Cette section donne les d&eacute;tails de chaque classe et propri&eacute;t&eacut
   <h3>ParadigmType<sup class="type-c" title="classe">c</sup> <span class="backlink"> Retour à <a href="#toc">Table des matières</a> ou <a href="#classes">Retour vers les classes</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/ontosim-dis#ParadigmType</p>
   <div class="comment">
-   <span class="markdown">Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des couches 3A et 3B (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique.</span>
+   <span class="markdown">Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des modules 3A-AgentBased et 3B-Compartmental (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique.</span>
   </div>
   <dl class="description">
    <dt>

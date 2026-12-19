@@ -9,16 +9,16 @@
 @base <https://w3id.org/ontosim-dis#> .
 
 <https://w3id.org/ontosim-dis/layer4-infectious> rdf:type owl:Ontology ;
-                                                  owl:versionIRI <https://w3id.org/ontosim-dis/layer4-infectious/1.4> ;
-                                                  owl:imports <https://w3id.org/ontosim-dis/layer4-core/1.4> ;
+                                                  owl:versionIRI <https://w3id.org/ontosim-dis/layer4-infectious/1.5> ;
+                                                  owl:imports <https://w3id.org/ontosim-dis/layer4-core/1.5> ;
                                                   dcterms:created "2026" ;
                                                   dcterms:creator "Paul Cheikh Anta DIOUF" ;
                                                   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                                   rdfs:comment "First extension of the disease-agnostic core: pathogen, transmission route, epidemiological roles, and the periods that only make sense for an infection."@en ,
                                                                "Première extension du noyau commun : agent pathogène, voie de transmission, rôles épidémiologiques, et les périodes qui n'ont de sens que pour une infection."@fr ;
-                                                  rdfs:label "OntoSim-Dis Couche 4-Infectious - Extension aux maladies transmissibles"@fr ,
-                                                             "OntoSim-Dis Layer 4-Infectious - Communicable disease extension"@en ;
-                                                  owl:versionInfo "1.4" .
+                                                  rdfs:label "OntoSim-Dis 4-Infectious - Extension aux maladies infectieuses"@fr ,
+                                                             "OntoSim-Dis 4-Infectious - Infectious disease extension"@en ;
+                                                  owl:versionInfo "1.5" .
 
 #################################################################
 #    Object Properties

@@ -1849,10 +1849,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000116" : [ {
     "@language" : "en",
-    "@value" : "Direct superclass of dsim:SimulationKnowledgeArtifact (Layer 2). Groups all informational artifacts of the ontology."
+    "@value" : "Direct superclass of dsim:SimulationKnowledgeArtifact (layer 2). Groups all informational artifacts of the ontology."
   }, {
     "@language" : "fr",
-    "@value" : "Superclasse directe de dsim:SimulationKnowledgeArtifact (Couche 2). Regroupe tous les artefacts informationnels de l'ontologie"
+    "@value" : "Superclasse directe de dsim:SimulationKnowledgeArtifact (couche 2). Regroupe tous les artefacts informationnels de l'ontologie"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
@@ -2218,10 +2218,10 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "fr",
-    "@value" : "L'ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l'ensemble.\nSa distinction centrale porte sur le risque : le risque d'une transition dépend-il de l'effectif d'une catégorie d'individus, comme dans une maladie transmissible, ou seulement de l'individu ? On décrit un modèle et la maladie qu'il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage."
+    "@value" : "L'ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l'ensemble.\nLes dix modules sont rangés en quatre couches, et chaque couche répond à une question. Couche 1 (qu'est-ce qui existe ?) : 1-Foundational. Couche 2 (comment modélise-t-on ?) : 2-ModSim. Couche 3 (avec quel paradigme ?) : 3A-AgentBased et 3B-Compartmental. Couche 4 (que modélise-t-on ?) : 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks et 4-Transfer. Le nom de chaque module commence par le numéro de sa couche.\nSa distinction centrale porte sur le risque : le risque d'une transition dépend-il de l'effectif d'une catégorie d'individus, comme dans une maladie transmissible, ou seulement de l'individu ? On décrit un modèle et la maladie qu'il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage."
   }, {
     "@language" : "en",
-    "@value" : "The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.\nIts central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling."
+    "@value" : "The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.\nThe ten modules are arranged in four layers, and each layer answers one question. Layer 1 (what exists?): 1-Foundational. Layer 2 (how do we model?): 2-ModSim. Layer 3 (which paradigm?): 3A-AgentBased and 3B-Compartmental. Layer 4 (what do we model?): 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks and 4-Transfer. The name of each module begins with the number of its layer.\nIts central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -2231,10 +2231,10 @@
     "@value" : "OntoSim-Dis - ontologie complète"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://w3id.org/ontosim-dis/1.4"
+    "@id" : "https://w3id.org/ontosim-dis/1.5"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "1.4"
+    "@value" : "1.5"
   } ]
 }, {
   "@id" : "https://w3id.org/ontosim-dis#ADEQUACY",
@@ -4263,10 +4263,10 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "fr",
-    "@value" : "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des couches 3A et 3B (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."
+    "@value" : "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des modules 3A-AgentBased et 3B-Compartmental (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."
   }, {
     "@language" : "en",
-    "@value" : "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of layers 3A and 3B (agents, compartments): a compartmental model may be deterministic or stochastic."
+    "@value" : "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of modules 3A-AgentBased and 3B-Compartmental (agents, compartments): a compartmental model may be deterministic or stochastic."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",

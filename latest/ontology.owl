@@ -12,7 +12,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="https://w3id.org/ontosim-dis">
-        <owl:versionIRI rdf:resource="https://w3id.org/ontosim-dis/1.4"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/ontosim-dis/1.5"/>
         <terms:abstract xml:lang="en">OntoSim-Dis represents disease simulation models: their structure, their paradigm, compartmental or agent-based, their parameters and their execution. It also describes what each model represents: the disease, with its health states, its transitions and what governs each transition, and the context for which the model was built. It focuses on infectious diseases: a dedicated module covers pathogens, hosts, vectors, reservoirs and transmission routes, on top of a core common to all diseases.</terms:abstract>
         <terms:abstract xml:lang="fr">OntoSim-Dis représente les modèles de simulation des maladies : leur structure, leur paradigme, à compartiments ou multi-agents, leurs paramètres et leur exécution. Elle décrit aussi ce que chaque modèle représente : la maladie, avec ses états de santé, ses transitions et ce qui gouverne chaque transition, et le contexte pour lequel le modèle a été construit. Elle est centrée sur les maladies infectieuses : un module leur est consacré (agents pathogènes, hôtes, vecteurs, réservoirs, voies de transmission), au-dessus d&apos;un noyau commun à toutes les maladies.</terms:abstract>
         <terms:created>2026</terms:created>
@@ -23,12 +23,14 @@
         <vann:preferredNamespacePrefix>dsim</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/ontosim-dis#</vann:preferredNamespaceUri>
         <rdfs:comment xml:lang="fr">L&apos;ontologie OntoSim-Dis complète, une ontologie des modèles de simulation des maladies. Ce fichier ne contient aucun terme : il importe les dix modules et porte les métadonnées de l&apos;ensemble.
+Les dix modules sont rangés en quatre couches, et chaque couche répond à une question. Couche 1 (qu&apos;est-ce qui existe ?) : 1-Foundational. Couche 2 (comment modélise-t-on ?) : 2-ModSim. Couche 3 (avec quel paradigme ?) : 3A-AgentBased et 3B-Compartmental. Couche 4 (que modélise-t-on ?) : 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks et 4-Transfer. Le nom de chaque module commence par le numéro de sa couche.
 Sa distinction centrale porte sur le risque : le risque d&apos;une transition dépend-il de l&apos;effectif d&apos;une catégorie d&apos;individus, comme dans une maladie transmissible, ou seulement de l&apos;individu ? On décrit un modèle et la maladie qu&apos;il représente ; le raisonneur en déduit si la maladie est couplée à la population, et si le modèle réalise ce couplage.</rdfs:comment>
         <rdfs:comment xml:lang="en">The complete OntoSim-Dis ontology, an ontology of disease simulation models. This file contains no term: it imports the ten modules and carries the metadata of the whole.
+The ten modules are arranged in four layers, and each layer answers one question. Layer 1 (what exists?): 1-Foundational. Layer 2 (how do we model?): 2-ModSim. Layer 3 (which paradigm?): 3A-AgentBased and 3B-Compartmental. Layer 4 (what do we model?): 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks and 4-Transfer. The name of each module begins with the number of its layer.
 Its central distinction concerns risk: does the risk of a transition depend on the number of individuals in some category, as in a transmissible disease, or only on the individual? The modeller describes a model and the disease it represents; the reasoner infers whether the disease is coupled to the population, and whether the model realises that coupling.</rdfs:comment>
         <rdfs:label xml:lang="en">OntoSim-Dis - complete ontology</rdfs:label>
         <rdfs:label xml:lang="fr">OntoSim-Dis - ontologie complète</rdfs:label>
-        <owl:versionInfo>1.4</owl:versionInfo>
+        <owl:versionInfo>1.5</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -2302,8 +2304,8 @@ x overlaps y if and only if there exists some z such that x has part z and z par
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000030">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000031"/>
-        <obo:IAO_0000116 xml:lang="en">Direct superclass of dsim:SimulationKnowledgeArtifact (Layer 2). Groups all informational artifacts of the ontology.</obo:IAO_0000116>
-        <obo:IAO_0000116 xml:lang="fr">Superclasse directe de dsim:SimulationKnowledgeArtifact (Couche 2). Regroupe tous les artefacts informationnels de l&apos;ontologie</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">Direct superclass of dsim:SimulationKnowledgeArtifact (layer 2). Groups all informational artifacts of the ontology.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="fr">Superclasse directe de dsim:SimulationKnowledgeArtifact (couche 2). Regroupe tous les artefacts informationnels de l&apos;ontologie</obo:IAO_0000116>
         <rdfs:comment xml:lang="en">A generically dependent continuant that is about some thing.</rdfs:comment>
         <rdfs:label xml:lang="en">information content entity</rdfs:label>
     </owl:Class>
@@ -3847,8 +3849,8 @@ tombent ; COVID, grippe et rougeole n&apos;y tombent pas.</rdfs:comment>
             </owl:Class>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/ontosim-dis#SimulationKnowledgeArtifact"/>
-        <rdfs:comment xml:lang="fr">Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des couches 3A et 3B (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Nature of the model&apos;s handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of layers 3A and 3B (agents, compartments): a compartmental model may be deterministic or stochastic.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des modules 3A-AgentBased et 3B-Compartmental (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Nature of the model&apos;s handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of modules 3A-AgentBased and 3B-Compartmental (agents, compartments): a compartmental model may be deterministic or stochastic.</rdfs:comment>
         <rdfs:label xml:lang="en">ParadigmType</rdfs:label>
     </owl:Class>
     

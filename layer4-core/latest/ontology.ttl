@@ -9,18 +9,18 @@
 @base <https://w3id.org/ontosim-dis#> .
 
 <https://w3id.org/ontosim-dis/layer4-core> rdf:type owl:Ontology ;
-                                            owl:versionIRI <https://w3id.org/ontosim-dis/layer4-core/1.4> ;
-                                            owl:imports <https://w3id.org/ontosim-dis/layer2/1.4> ,
-                                                        <https://w3id.org/ontosim-dis/layer4-ogms/1.4> ;
+                                            owl:versionIRI <https://w3id.org/ontosim-dis/layer4-core/1.5> ;
+                                            owl:imports <https://w3id.org/ontosim-dis/layer2/1.5> ,
+                                                        <https://w3id.org/ontosim-dis/layer4-ogms/1.5> ;
                                             dcterms:created "2026" ;
                                             dcterms:creator "Paul Cheikh Anta DIOUF" ;
                                             dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                             dcterms:source "OGMS" ;
                                             rdfs:comment "Noyau de la couche 4, indépendant du type de maladie. Fournit la théorie de la maladie d'OGMS, les états de santé, les transitions entre eux, le déterminant qui gouverne chaque transition et les ponts par lesquels tout paradigme de modélisation déclare ce que ses composants représentent."@fr ,
                                                          "The core of layer 4, independent of the type of disease. Provides the OGMS theory of disease, health states, transitions between them, the determinant that governs each transition, and the bridges by which any modelling paradigm states what its components represent."@en ;
-                                            rdfs:label "OntoSim-Dis Couche 4-Core - Noyau commun à toutes les maladies"@fr ,
-                                                       "OntoSim-Dis Layer 4-Core - Disease-agnostic core"@en ;
-                                            owl:versionInfo "1.4" .
+                                            rdfs:label "OntoSim-Dis 4-Core - Noyau commun à toutes les maladies"@fr ,
+                                                       "OntoSim-Dis 4-Core - Disease-agnostic core"@en ;
+                                            owl:versionInfo "1.5" .
 
 #################################################################
 #    Annotation properties
