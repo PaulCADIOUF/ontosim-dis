@@ -9,8 +9,8 @@
 @base <https://w3id.org/ontosim-dis#> .
 
 <https://w3id.org/ontosim-dis/layer4-transfer> rdf:type owl:Ontology ;
-                                                owl:versionIRI <https://w3id.org/ontosim-dis/layer4-transfer/1.4> ;
-                                                owl:imports <https://w3id.org/ontosim-dis/layer4-context/1.4> ;
+                                                owl:versionIRI <https://w3id.org/ontosim-dis/layer4-transfer/1.5> ;
+                                                owl:imports <https://w3id.org/ontosim-dis/layer4-context/1.5> ;
                                                 dcterms:created "2026" ;
                                                 dcterms:creator "Paul Cheikh Anta DIOUF" ;
                                                 dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -22,7 +22,7 @@ Un paramètre qui ne dépend d'aucun élément de contexte se garde tel quel.
 Ce module est à part du module 4-Context : 4-Context décrit un contexte, celui-ci dit ce que coûte un changement de contexte."""@fr ;
                                                 rdfs:label "OntoSim-Dis 4-Transfer - Transférabilité des paramètres"@fr ,
                                                            "OntoSim-Dis 4-Transfer - Transferability of parameters"@en ;
-                                                owl:versionInfo "1.4" .
+                                                owl:versionInfo "1.5" .
 
 #################################################################
 #    Object Properties

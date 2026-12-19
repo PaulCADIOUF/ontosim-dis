@@ -1,10 +1,10 @@
 # OntoSim-Dis — Module 4-Transfer (couche 4) : changer un modèle de contexte
 
 **Fichier :** `src/ontology/layer4-transfer.ttl`
-**IRI :** `https://w3id.org/ontosim-dis/layer4-transfer` — version `https://w3id.org/ontosim-dis/layer4-transfer/1.4`
-**Importe :** `https://w3id.org/ontosim-dis/layer4-context/1.4`
+**IRI :** `https://w3id.org/ontosim-dis/layer4-transfer` — version `https://w3id.org/ontosim-dis/layer4-transfer/1.5`
+**Importe :** `https://w3id.org/ontosim-dis/layer4-context/1.5`
 **Licence :** CC BY 4.0
-**Statut :** version 1.4. Module ajouté en novembre 2026, dans la version 1.2 ; la 1.3 lui
+**Statut :** version 1.5. Module ajouté en novembre 2026, dans la version 1.2 ; la 1.3 lui
 ajoute une cinquième origine, « mesurée ». Voir *Versionnement*.
 
 ## Rôle
@@ -166,5 +166,5 @@ d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la docu
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. L'ajout de ce module a fait
 passer l'ensemble de 1.1 à 1.2, en un seul geste ; l'ajout de l'origine « mesurée » l'a fait
-passer en 1.3. La 1.4, en décembre 2026, ne change aucun axiome : elle est la première version archivée sur Zenodo. Voir la fiche de 2-ModSim,
+passer en 1.3. La 1.4, en décembre 2026, ne change aucun axiome : elle est la première version archivée sur Zenodo. La 1.5, en décembre 2026, ne change aucun axiome non plus : les modules y reçoivent leurs noms, comme 2-ModSim ou 3A-AgentBased, dans leurs en-têtes. Voir la fiche de 2-ModSim,
 *Versionnement*.

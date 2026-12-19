@@ -1,10 +1,10 @@
 # OntoSim-Dis — Module 3A-AgentBased (couche 3) : paradigme multi-agents
 
 **Fichier :** `src/ontology/layer3a_mas.ttl`
-**IRI :** `https://w3id.org/ontosim-dis/layer3a` — version `https://w3id.org/ontosim-dis/layer3a/1.4`
-**Importe :** `https://w3id.org/ontosim-dis/layer2/1.4`
+**IRI :** `https://w3id.org/ontosim-dis/layer3a` — version `https://w3id.org/ontosim-dis/layer3a/1.5`
+**Importe :** `https://w3id.org/ontosim-dis/layer2/1.5`
 **Licence :** CC BY 4.0
-**Statut :** version 1.4, sans changement depuis la 1.1 (octobre 2026 : `InteractionTriggeredTransition` devient une classe
+**Statut :** version 1.5, sans changement des axiomes depuis la 1.1 (octobre 2026 : `InteractionTriggeredTransition` devient une classe
 définie). Voir *Versionnement*.
 
 ## Rôle
@@ -214,7 +214,7 @@ Le numéro de version suit l'empilement entier, pas ce fichier seul. Le module e
 avec les autres, en un seul geste, par `tools/version.py`. Voir la fiche de 2-ModSim,
 *Versionnement*.
 L'empilement est passé en 1.2 en novembre 2026, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Ce
-fichier n'a pas changé.
+fichier n'a pas changé. La 1.5, en décembre 2026, ne change aucun axiome non plus : les modules y reçoivent leurs noms, comme 2-ModSim ou 3A-AgentBased, dans leurs en-têtes.
 <br>
 
 <p align="center">

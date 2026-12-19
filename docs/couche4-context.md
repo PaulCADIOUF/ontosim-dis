@@ -1,11 +1,11 @@
 # OntoSim-Dis — Module 4-Context (couche 4) : population, territoire, climat, infrastructure
 
 **Fichier :** `src/ontology/layer4-context.ttl`
-**IRI :** `https://w3id.org/ontosim-dis/layer4-context` — version `https://w3id.org/ontosim-dis/layer4-context/1.4`
-**Importe :** `https://w3id.org/ontosim-dis/layer2/1.4`
+**IRI :** `https://w3id.org/ontosim-dis/layer4-context` — version `https://w3id.org/ontosim-dis/layer4-context/1.5`
+**Importe :** `https://w3id.org/ontosim-dis/layer2/1.5`
 **Licence :** CC BY 4.0
-**Statut :** version 1.4. Aucun axiome n'a changé depuis la 1.0 ; seuls l'en-tête et des
-textes ont été revus (octobre 2026 : guillemets d'en-tête corrigés, accents rétablis). Voir
+**Statut :** version 1.5. Aucun axiome n'a changé depuis la 1.0 ; seuls l'en-tête et des
+textes ont été revus (octobre 2026 : guillemets d'en-tête corrigés, accents rétablis ; décembre 2026 : nom du module dans l'en-tête). Voir
 *Versionnement*.
 
 ## Rôle
@@ -162,7 +162,7 @@ pour les 7 propriétés d'objet, avec la même réponse que pour 2-ModSim. Le ra
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. Même sans changement
 d'axiome, le module est passé en 1.1 avec les autres, en un seul geste, et son import de
-2-ModSim a suivi. Il est passé en 1.2 en novembre 2026, de la même façon, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Voir la fiche de 2-ModSim, *Versionnement*.
+2-ModSim a suivi. Il est passé en 1.2 en novembre 2026, de la même façon, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. La 1.5, en décembre 2026, ne change aucun axiome non plus : les modules y reçoivent leurs noms, comme 2-ModSim ou 3A-AgentBased, dans leurs en-têtes. Voir la fiche de 2-ModSim, *Versionnement*.
 
 <br>
 
