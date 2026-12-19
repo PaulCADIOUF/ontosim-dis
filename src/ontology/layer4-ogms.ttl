@@ -24,8 +24,8 @@ These terms are kept in a separate file, to distinguish imported material from t
                                                          """Términos reutilizados de la Ontology for General Medical Science (OGMS), extraídos con el método MIREOT.
 OGMS es una ontología general del dominio médico; por lo tanto, no pertenece a la capa 1, que debe permanecer independiente de cualquier dominio.
 Estos términos se encuentran en un archivo aparte, para distinguir lo importado de lo propio de OntoSim-Dis."""@es ;
-                                            rdfs:label "OntoSim-Dis - Module d'import OGMS"@fr ,
-                                                       "OntoSim-Dis - OGMS import module"@en ;
+                                            rdfs:label "OntoSim-Dis 4-OGMS - Module d'import OGMS"@fr ,
+                                                       "OntoSim-Dis 4-OGMS - OGMS import module"@en ;
                                             owl:versionInfo "1.4" .
 
 #################################################################

@@ -18,8 +18,8 @@
                                             dcterms:source "OGMS" ;
                                             rdfs:comment "Noyau de la couche 4, indépendant du type de maladie. Fournit la théorie de la maladie d'OGMS, les états de santé, les transitions entre eux, le déterminant qui gouverne chaque transition et les ponts par lesquels tout paradigme de modélisation déclare ce que ses composants représentent."@fr ,
                                                          "The core of layer 4, independent of the type of disease. Provides the OGMS theory of disease, health states, transitions between them, the determinant that governs each transition, and the bridges by which any modelling paradigm states what its components represent."@en ;
-                                            rdfs:label "OntoSim-Dis Couche 4-Core - Noyau commun à toutes les maladies"@fr ,
-                                                       "OntoSim-Dis Layer 4-Core - Disease-agnostic core"@en ;
+                                            rdfs:label "OntoSim-Dis 4-Core - Noyau commun à toutes les maladies"@fr ,
+                                                       "OntoSim-Dis 4-Core - Disease-agnostic core"@en ;
                                             owl:versionInfo "1.4" .
 
 #################################################################

@@ -16,16 +16,16 @@
                                        dcterms:created "2026" ;
                                        dcterms:creator "Paul Cheikh Anta DIOUF" ;
                                        dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-                                       dcterms:source "Couche 1"@fr ;
-                                       rdfs:comment """Capa 2: Esta capa responde a la pregunta: ¿Cómo modelamos?
+                                       dcterms:source "Module 1-Foundational"@fr ;
+                                       rdfs:comment """Módulo 2-ModSim, único módulo de la capa 2, que responde a la pregunta: ¿Cómo modelamos?
 Aquí encontramos los conceptos genéricos de simulación; estos conceptos son comunes a todos los paradigmas de modelado e independientes de cualquier campo médico."""@es ,
-                                                    """Couche 2 : cette couche répond à la question « comment modéliser ? ».
+                                                    """Module 2-ModSim, seul module de la couche 2, qui répond à la question « comment modéliser ? ».
 Elle rassemble les concepts génériques de simulation, communs à tous les paradigmes de modélisation et indépendants de tout domaine médical."""@fr ,
-                                                    """Layer 2: This layer addresses the question of how to model.
+                                                    """Module 2-ModSim, the only module of layer 2, which addresses the question of how to model.
 It contains generic simulation concepts, concepts that are common to all modeling paradigms and independent of any specific medical field."""@en ;
-                                       rdfs:label "OntoSim-Dis Capa 2 - Ontología de simulación"@es ,
-                                                  "OntoSim-Dis Couche 2 - Ontologie de modélisation et simulation"@fr ,
-                                                  "OntoSim-Dis Layer 2 - Simulation Ontology"@en ;
+                                       rdfs:label "OntoSim-Dis 2-ModSim - Ontología de simulación"@es ,
+                                                  "OntoSim-Dis 2-ModSim - Ontologie de modélisation et simulation"@fr ,
+                                                  "OntoSim-Dis 2-ModSim - Simulation Ontology"@en ;
                                        owl:versionInfo "1.4" .
 
 #################################################################
@@ -731,8 +731,8 @@ dsim:ParadigmType rdf:type owl:Class ;
                                                   )
                                       ] ;
                   rdfs:subClassOf dsim:SimulationKnowledgeArtifact ;
-                  rdfs:comment "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des couches 3A et 3B (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."@fr ,
-                               "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of layers 3A and 3B (agents, compartments): a compartmental model may be deterministic or stochastic."@en ;
+                  rdfs:comment "Nature du traitement du hasard par le modèle : déterministe ou stochastique. Liste fermée. Malgré son nom, cette classe ne désigne pas le paradigme de modélisation au sens des modules 3A-AgentBased et 3B-Compartmental (agents, compartiments) : un modèle à compartiments peut être déterministe ou stochastique."@fr ,
+                               "Nature of the model's handling of chance: deterministic or stochastic. Closed list. Despite its name, this class does not denote the modelling paradigm in the sense of modules 3A-AgentBased and 3B-Compartmental (agents, compartments): a compartmental model may be deterministic or stochastic."@en ;
                   rdfs:label "ParadigmType"@en .
 
 

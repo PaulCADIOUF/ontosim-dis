@@ -16,12 +16,12 @@
                                                 dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                                 rdfs:comment """Transferability of a model's parameters from one context to another. It states which context element the value of a parameter depends on, and how that value was obtained. The reasoner then infers what a change of context requires: re-estimating the parameter, replacing it or recalculating it.
 A parameter that depends on no context element is kept as it is.
-This module stands apart from layer 4-Context: that layer describes a context, this one states what a change of context costs."""@en ,
+This module stands apart from module 4-Context: 4-Context describes a context, this one states what a change of context costs."""@en ,
                                                              """Transférabilité des paramètres d'un modèle d'un contexte à un autre. On y dit de quel élément de contexte dépend la valeur d'un paramètre, et comment cette valeur a été obtenue. Le raisonneur en déduit ce que demande un changement de contexte : réestimer le paramètre, le remplacer ou le recalculer.
 Un paramètre qui ne dépend d'aucun élément de contexte se garde tel quel.
-Ce module est à part de la couche 4-Context : elle décrit un contexte, il dit ce que coûte un changement de contexte."""@fr ;
-                                                rdfs:label "OntoSim-Dis Couche 4-Transfer - Transférabilité des paramètres"@fr ,
-                                                           "OntoSim-Dis Layer 4-Transfer - Transferability of parameters"@en ;
+Ce module est à part du module 4-Context : 4-Context décrit un contexte, celui-ci dit ce que coûte un changement de contexte."""@fr ;
+                                                rdfs:label "OntoSim-Dis 4-Transfer - Transférabilité des paramètres"@fr ,
+                                                           "OntoSim-Dis 4-Transfer - Transferability of parameters"@en ;
                                                 owl:versionInfo "1.4" .
 
 #################################################################

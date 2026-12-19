@@ -17,8 +17,8 @@
                                                dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                                rdfs:comment "Où, pour qui et dans quelles conditions un modèle s'applique : population, région géographique, climat, infrastructure de santé. Deuxième composant du Quadruplet de recomposition."@fr ,
                                                             "Where, for whom and under which conditions a model applies: population, geographic region, climate, health infrastructure. Second component of the recomposition Quadruplet."@en ;
-                                               rdfs:label "OntoSim-Dis Couche 4-Context - Connaissance de contexte"@fr ,
-                                                          "OntoSim-Dis Layer 4-Context - Context knowledge"@en ;
+                                               rdfs:label "OntoSim-Dis 4-Context - Connaissance de contexte"@fr ,
+                                                          "OntoSim-Dis 4-Context - Context knowledge"@en ;
                                                owl:versionInfo "1.4" .
 
 #################################################################

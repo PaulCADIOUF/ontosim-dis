@@ -17,12 +17,12 @@
                                         dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                         rdfs:comment """A key characteristic of a multi-agent system is the absence of centralized control, meaning each agent makes decisions and acts independently. Agents also communicate and react to the actions of others and their environment.
 This gives rise to the potential emergence of unexpected collective behavior.
-This layer is generic and therefore contains no medical content."""@en ,
+This module is generic and therefore contains no medical content."""@en ,
                                                      """La caractéristique principale d'un système multi-agents est l'absence de contrôle centralisé : chaque agent prend ses décisions et agit seul. Les agents communiquent aussi entre eux, et réagissent aux actions des autres et à leur environnement.
 D'où la possibilité de voir émerger un comportement collectif inattendu.
-Cette couche est générale : elle ne contient aucun contenu médical."""@fr ;
-                                        rdfs:label "OntoSim-Dis Couche 3A - Paradigme multi-agents"@fr ,
-                                                   "OntoSim-Dis Layer 3A - Agent-based paradigm"@en ;
+Ce module est général : il ne contient aucun contenu médical."""@fr ;
+                                        rdfs:label "OntoSim-Dis 3A-AgentBased - Paradigme multi-agents"@fr ,
+                                                   "OntoSim-Dis 3A-AgentBased - Agent-based paradigm"@en ;
                                         owl:versionInfo "1.4" .
 
 #################################################################

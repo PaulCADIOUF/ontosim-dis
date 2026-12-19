@@ -16,8 +16,8 @@
                                                   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
                                                   rdfs:comment "First extension of the disease-agnostic core: pathogen, transmission route, epidemiological roles, and the periods that only make sense for an infection."@en ,
                                                                "Première extension du noyau commun : agent pathogène, voie de transmission, rôles épidémiologiques, et les périodes qui n'ont de sens que pour une infection."@fr ;
-                                                  rdfs:label "OntoSim-Dis Couche 4-Infectious - Extension aux maladies transmissibles"@fr ,
-                                                             "OntoSim-Dis Layer 4-Infectious - Communicable disease extension"@en ;
+                                                  rdfs:label "OntoSim-Dis 4-Infectious - Extension aux maladies infectieuses"@fr ,
+                                                             "OntoSim-Dis 4-Infectious - Infectious disease extension"@en ;
                                                   owl:versionInfo "1.4" .
 
 #################################################################
