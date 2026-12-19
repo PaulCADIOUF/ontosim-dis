@@ -131,7 +131,7 @@ aucune des trois.
 
 ### 3. OOPS!
 
-**Résultat sur la version 1.2** (novembre 2026). OOPS! a évalué le fichier complet, produit
+**Résultat sur la version 1.2** (novembre 2026), **le même sur la version 1.5** (décembre 2026). OOPS! a évalué le fichier complet, produit
 par `tools/construire.sh` : aucun défaut critique, et aucun défaut nouveau par rapport à la
 1.1. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré, pour les 3 propriétés
 d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la documentation : lien

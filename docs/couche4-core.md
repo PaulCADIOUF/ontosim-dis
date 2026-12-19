@@ -256,7 +256,7 @@ un fichier qui exerce les trois ponts.
 
 ### 4. OOPS! 
 
-**Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
+**Résultat sur la version 1.1** (octobre 2026), **le même sur la version 1.5** (décembre 2026). OOPS! a évalué le fichier complet, produit
 par `tools/construire.sh` : aucun défaut critique. Pour ce module, deux défauts :
 
 - P13, inverse non déclaré, mineur, pour les 23 propriétés d'objet : même réponse que pour

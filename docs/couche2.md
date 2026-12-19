@@ -237,7 +237,7 @@ la même : c'est la limite L3, à prévoir dans l'outil qui produira les descrip
 
 ### 3. OOPS!
 
-**Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
+**Résultat sur la version 1.1** (octobre 2026), **le même sur la version 1.5** (décembre 2026). OOPS! a évalué le fichier complet, produit
 par `tools/construire.sh` : aucun défaut critique. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré,
 pour les 19 propriétés d'objet. Aucun usage ne demande le sens inverse pour l'instant, et OWL
 sait l'écrire au besoin ; à revoir si une couche supérieure en a besoin.

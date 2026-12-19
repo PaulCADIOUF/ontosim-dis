@@ -141,7 +141,7 @@ toujours invisible à une machine.
 
 ### 2. OOPS!
 
-**Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
+**Résultat sur la version 1.1** (octobre 2026), **le même sur la version 1.5** (décembre 2026). OOPS! a évalué le fichier complet, produit
 par `tools/construire.sh` : aucun défaut critique. Pour ce module, quatre défauts, tous prévus et voulus :
 
 | Défaut OOPS! | Niveau | Termes concernés | Réponse |
