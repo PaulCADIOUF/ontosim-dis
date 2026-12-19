@@ -14,12 +14,15 @@ sont en tête de `index_termes.md`, que le script `tools/index_termes.py` régé
 Chaque couche répond à **une question différente**, et c'est la question qui décide où va un
 terme.
 
-| Couche | Question | Exemple de terme |
-|---|---|---|
-| **Couche 1** | Qu'est-ce qui existe, au sens le plus général ? | processus, information, disposition |
-| **Couche 2** | Comment modélise-t-on ? | modèle, paramètre, état, transition |
-| **Couche 3** | Avec quel paradigme ? | compartiment, flux, agent, interaction |
-| **Couche 4** | Que modélise-t-on ? | maladie, état de santé, population, pathogène |
+| Couche | Question | Modules | Exemple de terme |
+|---|---|---|---|
+| **Couche 1** | Qu'est-ce qui existe, au sens le plus général ? | 1-Foundational | processus, information, disposition |
+| **Couche 2** | Comment modélise-t-on ? | 2-ModSim | modèle, paramètre, état, transition |
+| **Couche 3** | Avec quel paradigme ? | 3A-AgentBased, 3B-Compartmental | compartiment, flux, agent, interaction |
+| **Couche 4** | Que modélise-t-on ? | 4-OGMS, 4-Core, 4-Infectious, 4-Context, 4-Checks, 4-Transfer | maladie, état de santé, population, pathogène |
+
+Une couche est un niveau, qui répond à une question. Un module est un fichier, rangé dans une
+couche : son nom commence par le numéro de cette couche.
 
 Les applications ne forment pas une couche : elles ne créent aucun terme et décrivent chacune un cas précis, comme le modèle d'Althaus (2014) sur Ebola, avec le vocabulaire des quatre couches (voir « Les applications » plus bas).
 
@@ -29,14 +32,17 @@ Si c'est « que modélise-t-on », il va en couche 4, même s'il ressemble à un
 
 ---
 
-# 2. Les dix fichiers
+# 2. Les dix modules
 
-Un onzieme fichier, `ontosim-dis.ttl`, ne contient aucun terme : il importe les neuf modules
+Chaque module est un fichier. Les noms des fichiers et les IRI gardent leur forme d'origine
+(`layer2_modsim.ttl`, `https://w3id.org/ontosim-dis/layer2`) : ils sont publiés et ne changent pas.
+
+Un onzième fichier, `ontosim-dis.ttl`, ne contient aucun terme : il importe les dix modules
 et porte les métadonnées de l'ensemble, titre, auteur, licence et numéro de version. C'est lui
 qu'on ouvre pour avoir toute l'ontologie d'un coup, et c'est son adresse,
 `https://w3id.org/ontosim-dis`, qu'on donnera aux applications et à la documentation.
 
-## Couche 1 — `layer1_foundational.ttl` (22 termes)
+## Couche 1 — un seul module, 1-Foundational (`layer1_foundational.ttl`, 22 termes)
 
 **Aucun terme n'est de vous.** Ce fichier ne contient que des termes recopiés de BFO, RO et
 IAO : les catégories les plus générales qui existent — une chose, un processus, une
@@ -48,7 +54,7 @@ information, une disposition — et les relations qui les lient.
 **Ce qu'on n'y met jamais :** rien de médical, rien de simulation. C'est écrit dans sa
 définition : indépendante de tout domaine.
 
-## Couche 2 — `layer2_modsim.ttl` (105 termes)
+## Couche 2 — un seul module, 2-ModSim (`layer2_modsim.ttl`, 105 termes)
 
 **Le vocabulaire de la simulation, valable pour tous les paradigmes et toutes les maladies.**
 
@@ -75,24 +81,24 @@ Ce qu'on y trouve, en six familles :
 **Le piège à connaître.** `StateComponent` est une pièce de modèle, pas un état médical.
 « Susceptible » ne se met pas ici.
 
-## Couche 3 — deux fichiers, un par paradigme
+## Couche 3 — deux modules, un par paradigme
 
 Chacun répond à : comment ce modèle est-il construit ?
 
-### `layer3a_mas.ttl` — agents (22 termes)
+### 3A-AgentBased — agents (`layer3a_mas.ttl`, 22 termes)
 `AgentBasedModel`, `AgentType`, `AgentState`, `AgentTransition`, `InteractionType`, `Behavior`.
 Le couplage y prend la forme d'une **transition déclenchée par une interaction**
 (`InteractionTriggeredTransition`). C'est une classe définie : le raisonneur reconnaît seul
 toute transition d'agent déclenchée par une interaction.
 
-### `layer3b_equations.ttl` — compartiments (21 termes)
+### 3B-Compartmental — compartiments (`layer3b_equations.ttl`, 21 termes)
 `CompartmentalModel`, `Compartment`, `TransitionFlow`, `RateSpecification`,
 `DifferentialEquation`.
 Le couplage y prend la forme d'un **taux qui dépend du contenu d'un compartiment**
 (`CompartmentDependentRate`).
 
 ### Et les événements discrets ?
-La couche 3C, celle des événements discrets (le paradigme de JaDES), a été retirée le
+Le module 3C, celui des événements discrets (le paradigme de JaDES), a été retiré le
 9 octobre 2026. Son retour reste à décider. En attendant, rien dans l'ontologie ne décrit une
 activité, une ressource ou une file d'attente.
 
@@ -100,9 +106,9 @@ activité, une ressource ou une file d'attente.
 « vaccination ». Un agent est un agent, un compartiment est un compartiment ; ce qu'ils
 représentent se dit en couche 4.
 
-## Couche 4 — cinq fichiers
+## Couche 4 — six modules
 
-### `layer4-ogms.ttl` — les termes empruntés (10 termes)
+### 4-OGMS — les termes empruntés (`layer4-ogms.ttl`, 10 termes)
 **Aucun terme n'est de vous.** Ce sont les termes d'OGMS, l'ontologie de référence de la
 maladie : `disease`, `disorder`, `disease course` et ses quatre formes (aiguë, chronique,
 progressive, transitoire), `organism population`, `extended organism`,
@@ -110,7 +116,7 @@ progressive, transitoire), `organism population`, `extended organism`,
 
 **Pourquoi un fichier à part :** pour qu'on voie d'un coup d'œil ce qui n'est pas de vous.
 
-### `layer4_core.ttl` — le cœur (59 termes)
+### 4-Core — le cœur (`layer4_core.ttl`, 59 termes)
 **Ce qui vaut pour toute maladie, transmissible ou non.**
 
 - `DiseaseKnowledgeTemplate` — le DK du Quadruplet
@@ -129,7 +135,7 @@ progressive, transitoire), `organism population`, `extended organism`,
 **C'est le fichier le plus important de toute l'ontologie.** C'est là que se trouve la
 distinction qui fait votre contribution.
 
-### `layer4-context.ttl` — le contexte (34 termes)
+### 4-Context — le contexte (`layer4-context.ttl`, 34 termes)
 **Où, pour qui, dans quelles conditions.** C'est le CK du Quadruplet.
 
 `ContextKnowledge`, `Population`, `GeographicRegion` avec ses quatre niveaux, `Climate`,
@@ -138,7 +144,7 @@ distinction qui fait votre contribution.
 **C'est ce qui vous distingue le plus d'OSDi**, dont la population est une cohorte clinique
 sans géographie.
 
-### `layer4_infectious.ttl` — l'extension transmissible (49 termes)
+### 4-Infectious — l'extension aux maladies infectieuses (`layer4_infectious.ttl`, 49 termes)
 **Uniquement ce qui est propre aux maladies qui se transmettent.**
 
 `InfectiousDiseaseKnowledge`, `Pathogen` et ses quatre sortes, les dix voies de transmission,
@@ -153,7 +159,7 @@ seule parmi les maladies à transmission environnementale
 représentable. Le cycle de l'escargot lui-même, c'est-à-dire la façon dont cet effectif
 évolue, n'est pas encore décrit.
 
-### `layer4-checks.ttl` — les contrôles (3 termes)
+### 4-Checks — les contrôles (`layer4-checks.ttl`, 3 termes)
 **Ce qui compare un modèle à la maladie qu'il représente.** Ce fichier ne décrit ni une
 maladie ni un modèle : ses trois classes définies repèrent les **approximations statiques**,
 c'est-à-dire les modèles qui représentent une transition couplée sans en réaliser le
@@ -169,7 +175,7 @@ couplage.
 paradigmes (3A, 3B). Mis en 4-Core, ces contrôles auraient fait dépendre la description de la
 maladie des paradigmes.
 
-### `layer4-transfer.ttl` — le changement de contexte (14 termes)
+### 4-Transfer — le changement de contexte (`layer4-transfer.ttl`, 14 termes)
 **Ce qu'il faut refaire quand un modèle change de contexte.** Pour chaque paramètre, on
 déclare deux choses : l'élément du contexte dont sa valeur dépend (`dependsOnContextElement`)
 et l'origine de cette valeur (`hasValueOrigin`), qui est reprise de la littérature, supposée,
@@ -230,8 +236,8 @@ différents**, et que ce ne sont pas la même chose.
 | Où | Terme | Ce que c'est |
 |---|---|---|
 | 4-Context | `Population` | Un groupe de gens dans un territoire, avec sa taille et sa densité |
-| Module OGMS | `organism population` | La population réelle, au sens biologique |
-| 3B | `Compartment` | Une case du modèle, qui compte ensemble les individus d'une même situation |
+| 4-OGMS | `organism population` | La population réelle, au sens biologique |
+| 3B-Compartmental | `Compartment` | Une case du modèle, qui compte ensemble les individus d'une même situation |
 | 4-Core | `dependsOnCountIn` | La relation disant qu'un risque dépend d'un effectif |
 | 4-Infectious | `NonHumanHostState` | L'effectif d'une population non humaine, comme les escargots infectés |
 
@@ -247,11 +253,11 @@ infectés d'un point d'eau ? C'est un état de réservoir de 4-Infectious.
 C'est l'idée centrale de votre ontologie. **Une maladie est décrite une fois, et chaque
 paradigme s'y rattache.**
 
-| Niveau | Terme | Fichier |
+| Niveau | Terme | Module |
 |---|---|---|
 | La maladie | `PopulationCoupledDeterminant` | 4-Core |
-| En compartiments | `CompartmentDependentRate` | 3B |
-| En agents | `InteractionTriggeredTransition` | 3A |
+| En compartiments | `CompartmentDependentRate` | 3B-Compartmental |
+| En agents | `InteractionTriggeredTransition` | 3A-AgentBased |
 
 Les deux formes de modèle sont reliées à la maladie par la même relation,
 `realisesDeterminant`, déclarée en 4-Core.
@@ -272,16 +278,16 @@ statiques.
 | un agent pathogène, une voie de transmission, l'incubation | 4-Infectious |
 | un réservoir : des escargots infectés, des cercaires dans l'eau | 4-Infectious |
 | une population, une région, un climat, un hôpital | 4-Context |
-| un modèle, ses paramètres, son exécution, son simulateur | Couche 2 |
-| un modèle mécaniste ou empirique, général ou spécifique, son objectif | Couche 2 |
-| une loi de probabilité, une incertitude | Couche 2 |
-| un compartiment, un flux, une équation différentielle | 3B |
-| un agent, une interaction, un comportement | 3A |
+| un modèle, ses paramètres, son exécution, son simulateur | 2-ModSim |
+| un modèle mécaniste ou empirique, général ou spécifique, son objectif | 2-ModSim |
+| une loi de probabilité, une incertitude | 2-ModSim |
+| un compartiment, un flux, une équation différentielle | 3B-Compartmental |
+| un agent, une interaction, un comportement | 3A-AgentBased |
 | un modèle qui ignore le couplage de la maladie | 4-Checks |
 | un modèle qu'on réutilise dans un autre pays, un paramètre à réestimer | 4-Transfer |
 | une vaccination, un traitement, un dépistage | 4-Core |
 | une quarantaine, un masque, une distanciation | 4-Infectious |
-| une activité, une ressource, une file, un événement daté | **nulle part pour l'instant — la couche 3C a été retirée** |
+| une activité, une ressource, une file, un événement daté | **nulle part pour l'instant — le module 3C a été retiré** |
 | un coût, une utilité, un QALY | **nulle part — hors périmètre, c'est OSDi** |
 
 ---
@@ -289,10 +295,10 @@ statiques.
 # 6. Les six pièges qui reviennent
 
 **1. État de santé contre composant d'état.** `HealthState` est en 4-Core : c'est une
-connaissance sur la maladie. `StateComponent` est en couche 2 : c'est une pièce de modèle. Un
+connaissance sur la maladie. `StateComponent` est en 2-ModSim : c'est une pièce de modèle. Un
 compartiment **représente** un état de santé ; il n'en est pas un.
 
-**2. Deux relations qui se ressemblent.** `hasSourceState` en couche 2 relie des composants de
+**2. Deux relations qui se ressemblent.** `hasSourceState` en 2-ModSim relie des composants de
 modèle. `hasSourceHealthState` en 4-Core relie des connaissances. Ne les confondez pas.
 
 **3. Infectieux n'est pas couplé.** Une maladie est infectieuse si elle a un pathogène. Elle est
@@ -315,14 +321,14 @@ signale ; c'est à vous d'en juger.
 
 # 7. Le Quadruplet, où sont ses quatre pattes
 
-| Composant | Terme | Fichier |
+| Composant | Terme | Module |
 |---|---|---|
 | **DK** — connaissance de maladie | `DiseaseKnowledgeTemplate` | 4-Core |
 | **CK** — connaissance de contexte | `ContextKnowledge` | 4-Context |
-| **MSK** — connaissance de structure | `ModelStructureKnowledge` | Couche 2 |
-| **EK** — connaissance d'exécution | `ExecutionKnowledge` | Couche 2 |
+| **MSK** — connaissance de structure | `ModelStructureKnowledge` | 2-ModSim |
+| **EK** — connaissance d'exécution | `ExecutionKnowledge` | 2-ModSim |
 
-Les quatre pattes sont en place : l'EK a été ajoutée en couche 2, comme le prévoyait la
+Les quatre pattes sont en place : l'EK a été ajoutée à 2-ModSim, comme le prévoyait la
 décision D17.
 
 ---
@@ -347,5 +353,5 @@ plus.
 Pour un module précis, sa **fiche** donne le détail : contenu, raisons des choix, résultats
 de l'audit et des tests, décisions. Il y en a sept, dans `docs/` : `couche1.md`, `couche2.md`,
 `couche3a.md`, `couche3b.md`, `couche4-core.md`, `couche4-context.md` et `couche4-transfer.md`.
-Les modules OGMS, 4-Infectious et 4-Checks n'en ont pas encore. La liste de tous les documents
+Les modules 4-OGMS, 4-Infectious et 4-Checks n'en ont pas encore. La liste de tous les documents
 est dans `docs/README.md`.

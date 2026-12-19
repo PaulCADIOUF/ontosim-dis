@@ -132,8 +132,8 @@ dans des axiomes. Une requête ne peut donc pas le suivre. Q21 demande en plus u
 cibles vérifiées existantes dans `OSDi.ttl` le 9 octobre. Les 2 autres visent des termes OBO
 (`RiskFactor` → `OGMS_0000030`, `Population` → `OGMS_0000084`).
 
-Répartition par module : 19 en 4-Core (18 OSDi + 1 OBO), 13 en couche 2, 2 en 4-Context
-(1 + 1), 1 en 3A, 1 en 4-Infectious, **0 en 3B**.
+Répartition par module : 19 en 4-Core (18 OSDi + 1 OBO), 13 en 2-ModSim, 2 en 4-Context
+(1 + 1), 1 en 3A-AgentBased, 1 en 4-Infectious, **0 en 3B-Compartmental**.
 
 L'alignement retiré est le `relatedMatch` de `TransitionDeterminant` vers
 `osdi:hasRiskCharacterization` : il reliait une classe à une propriété. Une note de l'éditeur

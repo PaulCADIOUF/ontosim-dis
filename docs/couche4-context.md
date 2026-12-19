@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 4-Context : population, territoire, climat, infrastructure
+# OntoSim-Dis — Module 4-Context (couche 4) : population, territoire, climat, infrastructure
 
 **Fichier :** `src/ontology/layer4-context.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer4-context` — version `https://w3id.org/ontosim-dis/layer4-context/1.4`
@@ -28,7 +28,7 @@ construit. Population, territoire, climat, infrastructure de santé.
 Le pont est `hasContextKnowledge`, de domaine **`SimulationModel`** (couche 2) et de portée
 `ContextKnowledge`. Même principe que les ponts de D14 : le domaine est en couche 2, donc tout
 modèle qu'il soit multi-agents, compartimental ou d'un paradigme futur peut déclarer son contexte sans
-que cette couche connaisse les paradigmes.
+que ce module connaisse les paradigmes.
 
 ### Les quatre familles
 
@@ -91,11 +91,11 @@ matériel** d'organismes ; `osdi:Population` est une cohorte clinique ; notre `P
 
 ## Le seul module sans classe définie
 
-4-Context est le seul des huit modules de contenu (tous sauf la couche 1 et le module OGMS, qui
+4-Context est le seul des huit modules de contenu (tous sauf 1-Foundational et 4-OGMS, qui
 importent des termes) à n'avoir **aucune classe définie**. Les autres en ont de 2 à 8. Ce n'est pas un défaut en soi : décrire un contexte est un travail de
 vocabulaire et pas de classification.
 
-**Cette couche décrit un contexte, elle ne dit pas ce que coûte un changement de contexte.**
+**Ce module décrit un contexte, il ne dit pas ce que coûte un changement de contexte.**
 C'était la question Q19 :
 
 > Q19 — *Quels paramètres d'un modèle doivent être réestimés si on change de contexte
@@ -103,7 +103,7 @@ C'était la question Q19 :
 
 Jusqu'en octobre 2026, cette question n'avait pas de réponse : aucune propriété ne reliait un
 `ModelParameter` à l'élément de contexte dont sa valeur dépend. Depuis novembre 2026, le
-module 4-Transfer ajoute ce lien, sans toucher à cette couche. Il importe 4-Context et classe
+module 4-Transfer ajoute ce lien, sans toucher à 4-Context. Il importe 4-Context et classe
 les paramètres à réestimer, à remplacer ou à recalculer. Voir `couche4-transfer.md`. Q19 est
 notée `OK` dans `questions_de_competence.md`.
 
@@ -118,12 +118,12 @@ classe insatisfiable. Les deux erreurs du 8 octobre (les guillemets d'en-tête) 
 corrigées.
 
 Les deux avertissements signalent `hasContextKnowledge` et `isSubRegionOf` comme déclarées sans
-apparaître dans un axiome. **`hasContextKnowledge` est le pont de cette couche** : comme les
+apparaître dans un axiome. **`hasContextKnowledge` est le pont de ce module** : comme les
 trois ponts de D14 en 4-Core, il est correct et vide. Il a besoin d'un jeu d'essai, pas d'une
 suppression.
 
 Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 4-Context
-seule :
+seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer4-context.ttl \
@@ -141,8 +141,8 @@ comparable à celui du Sénégal ?*
 ### 3. OOPS!
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, un seul défaut, mineur : P13, inverse non déclaré,
-pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré,
+pour les 7 propriétés d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
 
 ---
 
@@ -161,8 +161,8 @@ pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rappo
 ## Versionnement
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. Même sans changement
-d'axiome, la couche est passée en 1.1 avec les autres, en un seul geste, et son import de la
-couche 2 a suivi. Elle est passée en 1.2 en novembre 2026, de la même façon, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Voir la fiche de la couche 2, *Versionnement*.
+d'axiome, le module est passé en 1.1 avec les autres, en un seul geste, et son import de
+2-ModSim a suivi. Il est passé en 1.2 en novembre 2026, de la même façon, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Voir la fiche de 2-ModSim, *Versionnement*.
 
 <br>
 

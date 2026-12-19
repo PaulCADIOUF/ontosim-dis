@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 3A : paradigme multi-agents
+# OntoSim-Dis — Module 3A-AgentBased (couche 3) : paradigme multi-agents
 
 **Fichier :** `src/ontology/layer3a_mas.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer3a` — version `https://w3id.org/ontosim-dis/layer3a/1.4`
@@ -9,15 +9,15 @@ définie). Voir *Versionnement*.
 
 ## Rôle
 
-La couche 3A dit **comment** un modèle multi-agents est construit : des agents autonomes,
+Le module 3A-AgentBased dit **comment** un modèle multi-agents est construit : des agents autonomes,
 chacun suivant son comportement, qui interagissent et dont les interactions produisent le
 comportement du système.
 
-**Elle ne dit jamais quelle maladie le modèle représente** (décision D9). C'est pour cela que
-`HumanAgent`, `VectorAgent`, `Susceptible`, `Infectious` et `Recovered` ont quitté cette couche :
+**Il ne dit jamais quelle maladie le modèle représente** (décision D9). C'est pour cela que
+`HumanAgent`, `VectorAgent`, `Susceptible`, `Infectious` et `Recovered` ont quitté ce module :
 ce sont des connaissances sur la maladie, elles appartiennent à la couche 4.
 
-**Conséquence chiffrée de ce nettoyage :** 3A est passée de 58 à 10 classes.
+**Conséquence chiffrée de ce nettoyage :** 3A est passé de 58 à 10 classes.
 
 ## Contenu
 
@@ -40,7 +40,7 @@ Chaque classe se rattache à une classe de la couche 2 au lieu de redéfinir sa 
 ce qui fait qu'une transition d'agent a déjà un état de départ et un état d'arrivée sans qu'on
 ait rien écrit ici.
 
-### Les deux sortes de transition -- le cœur de la couche
+### Les deux sortes de transition -- le cœur du module
 
 | Classe | Parent | Ce qu'elle impose |
 |---|---|---|
@@ -153,7 +153,7 @@ comme déclarées sans apparaître dans un axiome. **Conservées sciemment** : e
 décrire un modèle, elles ne servent pas au raisonnement. La revue finale des propriétés
 décoratives tranchera leur sort.
 
-Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 3A seule :
+Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 3A seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer3a_mas.ttl \
@@ -180,8 +180,8 @@ interaction déclenchante.
 ### 4. OOPS!
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, un seul défaut, mineur : P13, inverse non déclaré,
-pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré,
+pour les 7 propriétés d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
 
 ---
 
@@ -210,8 +210,8 @@ agent qui participe à une exécution. `participates in` a d'ailleurs été reti
 
 ## Versionnement
 
-Le numéro de version suit l'empilement entier, pas ce fichier seul. La couche est passée en 1.1
-avec les autres, en un seul geste, par `tools/version.py`. Voir la fiche de la couche 2,
+Le numéro de version suit l'empilement entier, pas ce fichier seul. Le module est passé en 1.1
+avec les autres, en un seul geste, par `tools/version.py`. Voir la fiche de 2-ModSim,
 *Versionnement*.
 L'empilement est passé en 1.2 en novembre 2026, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Ce
 fichier n'a pas changé.

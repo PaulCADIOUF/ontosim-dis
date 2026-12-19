@@ -32,7 +32,7 @@ Contrôles effectués sur un module :
 
 Le script audite chaque module avec ceux qu'il importe, puis l'ombrelle avec les 10 modules, puis chaque application de `src/applications/` avec toute l'ontologie, et compte les fichiers qui ont au moins une erreur. Pour aller plus vite sans HermiT : `bash tools/audit_tout.sh --no-reasoner`.
 
-**Un seul module**, par exemple la couche 2 :
+**Un seul module**, par exemple 2-ModSim :
 
     python tools/audit_ontosim.py --focus src/ontology/layer2_modsim.ttl --load src/ontology/layer1_foundational.ttl src/ontology/layer2_modsim.ttl --ref tools/ref/ro.owl tools/ref/iao.owl tools/ref/bfo.owl tools/ref/ogms-edit.owl
 
@@ -42,16 +42,16 @@ Le script audite chaque module avec ceux qu'il importe, puis l'ombrelle avec les
 
 | Module | Modules à donner à `--load` |
 |---|---|
-| couche 1 | couche 1 |
-| couche 2 | couches 1, 2 |
-| couche 3A | couches 1, 2, 3A |
-| couche 3B | couches 1, 2, 3B |
-| OGMS | couche 1, OGMS |
-| 4-Core | couches 1, 2, OGMS, 4-Core |
-| 4-Infectious | couches 1, 2, OGMS, 4-Core, 4-Infectious |
-| 4-Context | couches 1, 2, 4-Context |
-| 4-Checks | couches 1, 2, 3A, 3B, OGMS, 4-Core, 4-Checks |
-| 4-Transfer | couches 1, 2, 4-Context, 4-Transfer |
+| 1-Foundational | 1-Foundational |
+| 2-ModSim | 1-Foundational, 2-ModSim |
+| 3A-AgentBased | 1-Foundational, 2-ModSim, 3A-AgentBased |
+| 3B-Compartmental | 1-Foundational, 2-ModSim, 3B-Compartmental |
+| 4-OGMS | 1-Foundational, 4-OGMS |
+| 4-Core | 1-Foundational, 2-ModSim, 4-OGMS, 4-Core |
+| 4-Infectious | 1-Foundational, 2-ModSim, 4-OGMS, 4-Core, 4-Infectious |
+| 4-Context | 1-Foundational, 2-ModSim, 4-Context |
+| 4-Checks | 1-Foundational, 2-ModSim, 3A-AgentBased, 3B-Compartmental, 4-OGMS, 4-Core, 4-Checks |
+| 4-Transfer | 1-Foundational, 2-ModSim, 4-Context, 4-Transfer |
 | ombrelle | l'ombrelle et les 10 modules : HermiT vérifie alors toute l'ontologie |
 
 ## `reason.py` : le test de transmission environnementale

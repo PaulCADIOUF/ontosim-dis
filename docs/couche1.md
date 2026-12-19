@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 1 : fondations
+# OntoSim-Dis — Module 1-Foundational (couche 1) : fondations
 
 **Fichier :** `src/ontology/layer1_foundational.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer1` — version `https://w3id.org/ontosim-dis/layer1/1.4`
@@ -13,10 +13,10 @@
 
 ## Rôle
 
-La couche 1 contient les concepts fondateurs, indépendants de tout domaine applicatif. Elle
+Le module 1-Foundational, seul module de la couche 1, contient les concepts fondateurs, indépendants de tout domaine applicatif. Il
 fournit aux autres couches les catégories les plus générales — chose, processus, information,
-disposition — et les relations qui les lient. Elle ne contient **aucun terme médical** : c'est
-la raison d'être du module d'import OGMS séparé (décision D1).
+disposition — et les relations qui les lient. Il ne contient **aucun terme médical** : c'est
+la raison d'être du module d'import séparé 4-OGMS (décision D1).
 
 ## Sources et versions
 
@@ -28,7 +28,7 @@ la raison d'être du module d'import OGMS séparé (décision D1).
 
 **Attention sur les fichiers de référence.** Les `bfo.owl` et `ogms.owl` servis à la racine de
 leurs dépôts GitHub sont incomplets. Les bons fichiers sont déjà dans `tools/ref/` (voir
-`tools/ref/LISEZMOI.md`). Cette couche n'emploie aucun terme d'OGMS, mais la remarque vaut
+`tools/ref/LISEZMOI.md`). Ce module n'emploie aucun terme d'OGMS, mais la remarque vaut
 pour la vérification de 4-OGMS.
 
 ## Contenu : 23 termes importés
@@ -125,7 +125,7 @@ HermiT : aucune classe insatisfiable sur l'empilement complet.
 bash tools/audit_tout.sh
 ```
 
-ou, pour cette couche seule :
+ou, pour ce module seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer1_foundational.ttl \
@@ -142,12 +142,12 @@ toujours invisible à une machine.
 ### 2. OOPS!
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, quatre défauts, tous prévus et voulus :
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, quatre défauts, tous prévus et voulus :
 
 | Défaut OOPS! | Niveau | Termes concernés | Réponse |
 |---|---|---|---|
 | P11 domaine ou portée manquant | important | `part of`, `overlaps`, `mereotopologically related to`, `is about`, `has input`, `has output` | Conforme aux sources, qui ne les déclarent pas (décision M5). |
-| P13 inverse non déclaré | mineur | les mêmes sauf `overlaps`, qui est symétrique, plus `has participant` | Principe MIREOT : on n'importe pas les inverses qu'aucune couche n'utilise. |
+| P13 inverse non déclaré | mineur | les mêmes sauf `overlaps`, qui est symétrique, plus `has participant` | Principe MIREOT : on n'importe pas les inverses qu'aucun module n'utilise. |
 | P08 annotation manquante | mineur | `immaterial entity` | BFO 2.0 ne lui donne pas de définition, seulement une note ; la règle C1-16 interdit d'en inventer une. |
 | P04 élément isolé | mineur | `entity` | C'est la racine de BFO : rien au-dessus d'elle. |
 
@@ -162,7 +162,7 @@ C'est le contrôle [4] de l'audit : aucun écart au 19 octobre 2026.
 
 ## Versionnement
 
-Le dépôt porte une version par état de l'empilement entier et non une étiquette par couche :
+Le dépôt porte une version par état de l'empilement entier et non une étiquette par module :
 une adresse de version doit rester vraie et il est plus simple de garantir cela pour un
 ensemble cohérent que pour dix fichiers numérotés séparément.
 
@@ -177,14 +177,14 @@ fichier n'a pas changé.
 
 ## Décisions
 
-Le détail des décisions de cette couche, avec leurs raisons, est dans
+Le détail des décisions de ce module, avec leurs raisons, est dans
 `cahier_conception_couche1.md` (entrées C1-01 à C1-16).
 
 | Code | Question | État |
 |---|---|---|
 | D1 | Où placer OGMS ? | **Tranchée** : module d'import à part, `layer4-ogms.ttl` |
 | D2 | `has input` / `has output` : retirer, ou remplacer par `has specified input/output` d'OBI ? | **En suspens**, jusqu'à la conception de la recomposition |
-| D4 | Un agent participe-t-il directement à la simulation ? | **Sans objet** : la couche 3A ne décrit que des catégories d'agents, et `participates in` a été retiré |
+| D4 | Un agent participe-t-il directement à la simulation ? | **Sans objet** : le module 3A-AgentBased ne décrit que des catégories d'agents, et `participates in` a été retiré |
 
 ---
 

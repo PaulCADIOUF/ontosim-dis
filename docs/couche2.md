@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 2 : modélisation et simulation
+# OntoSim-Dis — Module 2-ModSim (couche 2) : modélisation et simulation
 
 **Fichier :** `src/ontology/layer2_modsim.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer2` — version `https://w3id.org/ontosim-dis/layer2/1.4`
@@ -9,9 +9,9 @@
 
 ## Rôle
 
-La couche 2 répond à la question : **comment modéliser ?** Elle contient les concepts de
+Le module 2-ModSim, seul module de la couche 2, répond à la question : **comment modéliser ?** Il contient les concepts de
 simulation communs à tous les paradigmes et indépendants de tout domaine médical. **Aucun terme
-de cette couche ne parle de maladie.**
+de ce module ne parle de maladie.**
 
 ## Contenu
 
@@ -80,7 +80,7 @@ l'analyse de sensibilité probabiliste.
 **Pourquoi elles sont ici et pas ailleurs.** Elles sont nées de l'analyse du modèle PBD, qui est
 un modèle à événements discrets — mais **« créé en travaillant sur la DES » n'est pas « est de
 la DES »**. Le test est simple : *ce terme a-t-il un sens dans un modèle compartimental ?* Une
-loi Beta sur β dans un SIR, oui. Elles sont donc restées quand la couche 3C a été supprimée
+loi Beta sur β dans un SIR, oui. Elles sont donc restées quand le module 3C a été supprimé
 (décision D21) et elles sont en couche 2 parce qu'elles ne parlent ni de paradigme ni de
 maladie.
 
@@ -208,7 +208,7 @@ Pour reproduire, depuis la racine du dépôt (installation : voir `tools/README.
 bash tools/audit_tout.sh
 ```
 
-ou, pour la couche 2 seule :
+ou, pour 2-ModSim seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer2_modsim.ttl \
@@ -238,28 +238,28 @@ la même : c'est la limite L3, à prévoir dans l'outil qui produira les descrip
 ### 3. OOPS!
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, un seul défaut, mineur : P13, inverse non déclaré,
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré,
 pour les 19 propriétés d'objet. Aucun usage ne demande le sens inverse pour l'instant, et OWL
 sait l'écrire au besoin ; à revoir si une couche supérieure en a besoin.
 
 Ni P08, ni P11, ni P40 : toutes les entités ont libellé et commentaire, toutes les propriétés
 ont domaine et portée. P22, conventions de nommage mélangées, vise toute l'ontologie et
-notamment les valeurs en MAJUSCULES de cette couche : c'est voulu, voir le guide, section 8.
+notamment les valeurs en MAJUSCULES de ce module : c'est voulu, voir le guide, section 8.
 Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
 
 ---
 
 ## Versionnement
 
-**La couche est en 1.1 depuis octobre 2026.** Depuis la 1.0, elle a reçu les sept lois de
+**Le module est en 1.1 depuis octobre 2026.** Depuis la 1.0, il a reçu les sept lois de
 probabilité, leurs huit paramètres et `hasUncertaintyDistribution`, puis l'EK et les trois
 listes qui classent un modèle.
 
 Le numéro change **pour l'empilement entier et en un seul geste**, avec `tools/version.py` :
 onze `versionIRI` (les dix modules et l'ombrelle), onze `owl:versionInfo`, vingt-deux `owl:imports`
-et les deux catalogues. Cette couche est importée par quatre modules — 3A, 3B, 4-Core et
+et les deux catalogues. Ce module est importé par quatre autres modules — 3A-AgentBased, 3B-Compartmental, 4-Core et
 4-Context — et par l'ombrelle. Un import qui pointe vers une version inexistante, c'est
-Protégé qui ne charge plus la couche.
+Protégé qui ne charge plus le module.
 
 L'empilement est passé en 1.2 en novembre 2026, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Ce
 fichier n'a pas changé.
@@ -280,7 +280,7 @@ fichier n'a pas changé.
 | — | Trois listes fermées classent un modèle : sa nature, sa portée et son objectif. |
 | — | `ParadigmType` garde son nom ; sa définition dit qu'il s'agit du traitement du hasard. |
 
-## Décisions ouvertes qui touchent cette couche
+## Décisions ouvertes qui touchent ce module
 
 | Code | Question | À trancher lors de |
 |---|---|---|
@@ -289,25 +289,25 @@ fichier n'a pas changé.
 | — | Alignement fin des sept lois avec les sous-classes d'OSDi | Mapping |
 
 
-## Conséquences pour les couches suivantes
+## Conséquences pour les modules suivants et les applications
 
-| Couche | Ce qui en dépend |
+| Module | Ce qui en dépend |
 |---|---|
-| 3A | `AgentBasedModel ⊑ SimulationModel` ; `AgentState ⊑ StateComponent` ; `AgentTransition ⊑ TransitionComponent` ; `Behavior ⊑ RuleComponent` ; `EnvironmentModel ⊑ EnvironmentComponent` ; `AgentType` et `InteractionType ⊑ ModelComponent` |
-| 3B | `CompartmentalModel ⊑ SimulationModel` ; `Compartment ⊑ StateComponent` ; `TransitionFlow ⊑ TransitionComponent` ; `RateSpecification ⊑ ModelParameter` ; `DifferentialEquation ⊑ ModelComponent` |
+| 3A-AgentBased | `AgentBasedModel ⊑ SimulationModel` ; `AgentState ⊑ StateComponent` ; `AgentTransition ⊑ TransitionComponent` ; `Behavior ⊑ RuleComponent` ; `EnvironmentModel ⊑ EnvironmentComponent` ; `AgentType` et `InteractionType ⊑ ModelComponent` |
+| 3B-Compartmental | `CompartmentalModel ⊑ SimulationModel` ; `Compartment ⊑ StateComponent` ; `TransitionFlow ⊑ TransitionComponent` ; `RateSpecification ⊑ ModelParameter` ; `DifferentialEquation ⊑ ModelComponent` |
 | 4-Core | **les trois ponts de D14** ont leur domaine ici : `representsHealthState` sur `StateComponent`, `representsStateTransition` sur `TransitionComponent`, `realisesDeterminant` sur `ModelComponent`. C'est pour cela que la couche 4 n'a pas besoin d'importer la couche 3. |
 | 4-Context | `hasContextKnowledge` a pour domaine `SimulationModel` |
 | 4-Checks | `StaticApproximationModel ⊑ SimulationModel` |
-| 5 | Les fichiers d'application, un par cas étudié, décriront des modèles avec ce vocabulaire ; la recomposition aura son propre module. |
+| Applications | Les fichiers d'application, un par cas étudié, décrivent des modèles avec ce vocabulaire ; la recomposition aura son propre module. |
 
 Une transition d'état de santé n'est **pas** un `TransitionComponent` (décision D18) : c'est une
 connaissance sur la maladie, qu'une transition de modèle représente par le pont
 `representsStateTransition`.
 
-La couche des événements discrets (3C) a été retirée le 9 octobre 2026 ; son retour reste à
+Le module des événements discrets (3C) a été retiré le 9 octobre 2026 ; son retour reste à
 décider.
 
-## Ce qui n'est pas dans cette couche
+## Ce qui n'est pas dans ce module
 
 Mis de côté dans l'ancien fichier `layer2-simulation.ttl`, en attente de la décision D2 :
 compositions de modèles, règles de synchronisation, contraintes de compatibilité,

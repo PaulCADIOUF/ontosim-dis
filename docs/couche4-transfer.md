@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 4-Transfer : changer un modèle de contexte
+# OntoSim-Dis — Module 4-Transfer (couche 4) : changer un modèle de contexte
 
 **Fichier :** `src/ontology/layer4-transfer.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer4-transfer` — version `https://w3id.org/ontosim-dis/layer4-transfer/1.4`
@@ -108,7 +108,7 @@ trois demandent des données du nouveau pays, et le R0 se recalcule une fois β 
 classe insatisfiable.
 
 Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 4-Transfer
-seule :
+seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer4-transfer.ttl \
@@ -134,7 +134,7 @@ aucune des trois.
 **Résultat sur la version 1.2** (novembre 2026). OOPS! a évalué le fichier complet, produit
 par `tools/construire.sh` : aucun défaut critique, et aucun défaut nouveau par rapport à la
 1.1. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré, pour les 3 propriétés
-d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documentation : lien
+d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la documentation : lien
 « Evaluation » en tête de page.
 
 ---
@@ -166,5 +166,5 @@ d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documen
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. L'ajout de ce module a fait
 passer l'ensemble de 1.1 à 1.2, en un seul geste ; l'ajout de l'origine « mesurée » l'a fait
-passer en 1.3. La 1.4, en décembre 2026, ne change aucun axiome : elle est la première version archivée sur Zenodo. Voir la fiche de la couche 2,
+passer en 1.3. La 1.4, en décembre 2026, ne change aucun axiome : elle est la première version archivée sur Zenodo. Voir la fiche de 2-ModSim,
 *Versionnement*.

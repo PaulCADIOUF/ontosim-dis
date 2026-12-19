@@ -1,4 +1,4 @@
-# OntoSim-Dis, Couche 4-Core : noyau de la connaissance de la maladie
+# OntoSim-Dis — Module 4-Core (couche 4) : noyau de la connaissance de la maladie
 
 **Fichier :** `src/ontology/layer4_core.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer4-core`, version `https://w3id.org/ontosim-dis/layer4-core/1.4`
@@ -125,7 +125,7 @@ trois d'entre elles sont les **ponts de la décision D14** :
 **Le point décisif : les domaines des trois premières sont des classes de la couche 2.** Un
 compartiment (3B), un état d'agent (3A), un flux (3B) et une transition d'agent (3A) en
 héritent automatiquement. **La
-couche 4 n'a donc pas besoin d'importer la couche 3** et une couche de paradigme future
+couche 4 n'a donc pas besoin d'importer la couche 3** et un module de paradigme futur
 héritera des ponts sans qu'on y touche.
 
 > **PS.** Les trois ponts sont déclarés avec domaine et portée mais n'apparaissent dans
@@ -219,7 +219,7 @@ avec la correction 7, qui a retiré la seule contrainte où elle figurait.
 d'essai, pas d'une suppression. `representsStateTransition` sert déjà dans 4-Checks, que cet
 audit ne charge pas. Les cinq autres relèvent de la revue finale.
 
-Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 4-Core seule :
+Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 4-Core seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer4_core.ttl \
@@ -257,10 +257,10 @@ un fichier qui exerce les trois ponts.
 ### 4. OOPS! 
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, deux défauts :
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, deux défauts :
 
-- P13, inverse non déclaré, mineur, pour les 23 propriétés d'objet : même réponse qu'en
-  couche 2 ;
+- P13, inverse non déclaré, mineur, pour les 23 propriétés d'objet : même réponse que pour
+  2-ModSim ;
 - P30, classes équivalentes non déclarées, important, pour `Intervention` et `Treatment` :
   fausse alerte. OOPS! les prend pour des synonymes, mais un traitement est une sorte
   d'intervention (`Treatment` ⊑ `PharmaceuticalIntervention` ⊑ `Intervention`), et une
@@ -299,7 +299,7 @@ Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
 Le module est en 1.1 depuis octobre 2026. Depuis la 1.0, il a reçu `CouplingSource`,
 `AcuteCourseDiseaseKnowledge` et les corrections 5, 6 et 7. Il est importé par 4-Infectious,
 par 4-Checks et par l'ombrelle, qui ont suivi. Le numéro suit l'empilement entier, en un seul
-geste : voir la fiche de la couche 2, *Versionnement*.
+geste : voir la fiche de 2-ModSim, *Versionnement*.
 L'empilement est passé en 1.2 en novembre 2026, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Ce fichier n'a pas changé.
 <br>
 

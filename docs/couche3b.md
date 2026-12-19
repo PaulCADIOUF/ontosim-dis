@@ -1,4 +1,4 @@
-# OntoSim-Dis — Couche 3B : paradigme compartimental
+# OntoSim-Dis — Module 3B-Compartmental (couche 3) : paradigme compartimental
 
 **Fichier :** `src/ontology/layer3b_equations.ttl`
 **IRI :** `https://w3id.org/ontosim-dis/layer3b` — version `https://w3id.org/ontosim-dis/layer3b/1.4`
@@ -10,16 +10,16 @@ commentaires ont été revus (octobre 2026 : guillemets d'en-tête corrigés, se
 
 ## Rôle
 
-La couche 3B dit **comment** un modèle compartimental est construit : la population est divisée
+Le module 3B-Compartmental dit **comment** un modèle compartimental est construit : la population est divisée
 en compartiments et des flux gouvernés par des taux font passer les individus de l'un à
 l'autre.
 
-**Elle ne dit jamais quelle maladie le modèle représente** (décision D9). `EpidemiologicalParameter`,
-`TransmissionRate`, `RecoveryRate` et les modèles nommés SIR et SEIR ont quitté cette couche :
+**Il ne dit jamais quelle maladie le modèle représente** (décision D9). `EpidemiologicalParameter`,
+`TransmissionRate`, `RecoveryRate` et les modèles nommés SIR et SEIR ont quitté ce module :
 les premiers sont des connaissances sur la maladie (couche 4), les seconds combinent un
 paradigme et des états de santé (décision D12, révisée en décembre 2026).
 
-**Conséquence chiffrée :** 3B est passée de 33 à 9 classes.
+**Conséquence chiffrée :** 3B est passé de 33 à 9 classes.
 
 ## Contenu
 
@@ -44,7 +44,7 @@ dit ce que le paradigme exige et un fichier qui ne la respecte pas est rejeté a
 différentielle dans un modèle compartimental donne la variation du contenu d'un compartiment et
 d'un seul, comme bilan des flux qui y entrent et en sortent.
 
-### Les deux sortes de taux -- le cœur de la couche
+### Les deux sortes de taux -- le cœur du module
 
 | Classe | Parent | Ce qu'elle impose |
 |---|---|---|
@@ -141,7 +141,7 @@ corrigées.
 L'avertissement signale `hasEquation` comme déclarée sans apparaître dans un axiome. Conservée
 sciemment, comme les trois propriétés décoratives de 3A.
 
-Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 3B seule :
+Pour reproduire, depuis la racine du dépôt : `bash tools/audit_tout.sh`, ou pour 3B seul :
 
 ```
 python tools/audit_ontosim.py --focus src/ontology/layer3b_equations.ttl \
@@ -175,8 +175,8 @@ individus sont distincts et en OWL ils ne le sont pas par défaut.
 ### 5. OOPS!
 
 **Résultat sur la version 1.1** (octobre 2026). OOPS! a évalué le fichier complet, produit
-par `tools/construire.sh` : aucun défaut critique. Pour cette couche, un seul défaut, mineur : P13, inverse non déclaré,
-pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
+par `tools/construire.sh` : aucun défaut critique. Pour ce module, un seul défaut, mineur : P13, inverse non déclaré,
+pour les 7 propriétés d'objet, avec la même réponse que pour 2-ModSim. Le rapport accompagne la documentation : lien « Evaluation » en tête de page.
 
 ---
 
@@ -205,8 +205,8 @@ pour les 7 propriétés d'objet, avec la même réponse qu'en couche 2. Le rappo
 ## Versionnement
 
 Le numéro de version suit l'empilement entier, pas ce fichier seul. Même sans changement
-d'axiome, la couche est passée en 1.1 avec les autres, en un seul geste, et son import de la
-couche 2 a suivi. Voir la fiche de la couche 2, *Versionnement*.
+d'axiome, le module est passé en 1.1 avec les autres, en un seul geste, et son import de
+2-ModSim a suivi. Voir la fiche de 2-ModSim, *Versionnement*.
 
 L'empilement est passé en 1.2 en novembre 2026, quand le module 4-Transfer a été ajouté, puis en 1.3, quand ce module a reçu une cinquième origine, et en 1.4, en décembre 2026, sans changement des axiomes, pour la première version archivée sur Zenodo. Ce fichier n'a pas changé.
 
