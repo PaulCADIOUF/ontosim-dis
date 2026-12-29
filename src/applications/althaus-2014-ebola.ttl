@@ -5,6 +5,7 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 
 
 #    Application : le modele d'Althaus (2014), decrit avec le vocabulaire d'OntoSim-Dis.
@@ -23,10 +24,11 @@
     dcterms:created "2026" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:imports <https://w3id.org/ontosim-dis/1.5> ;
-    owl:versionInfo "1.1" .
+    owl:versionInfo "1.2" .
 
 dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
 dcterms:source rdf:type owl:AnnotationProperty .
+skos:altLabel rdf:type owl:AnnotationProperty .
 
 
 #################################################################
@@ -35,6 +37,9 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 althaus:EbolaVirusDisease rdf:type owl:NamedIndividual , dsim:DiseaseKnowledgeTemplate ;
     dsim:diseaseName "Ebola virus disease" ;
+    rdfs:label "Ebola virus disease"@en , "Maladie à virus Ebola"@fr ;
+    skos:altLabel "Ebola"@en , "EVD"@en ,
+                  "Ebola"@fr , "MVE"@fr , "Fièvre hémorragique à virus Ebola"@fr ;
     dsim:hasPathogen althaus:EbolaVirus ;
     dsim:hasTransmissionRoute dsim:DIRECT_CONTACT ;
     dsim:hasHealthState althaus:Susceptible , althaus:Exposed , althaus:Infectious ,
@@ -42,8 +47,9 @@ althaus:EbolaVirusDisease rdf:type owl:NamedIndividual , dsim:DiseaseKnowledgeTe
     dsim:hasStateTransition althaus:Infection , althaus:EndOfIncubation ,
                             althaus:Recovery , althaus:Death ;
     dcterms:source <https://doi.org/10.1371/currents.outbreaks.91afb5e0f279e7f29e7056095255b288> ,
-                   <https://www.who.int/news-room/fact-sheets/detail/ebola-disease> ;
-    rdfs:comment "États et transitions tirés de l'article. L'article ne discute pas la voie de transmission : le contact direct vient de la fiche de l'OMS sur la maladie."@fr .
+                   <https://www.who.int/news-room/fact-sheets/detail/ebola-disease> ,
+                   <https://www.who.int/mediacentre/factsheets/fs103/fr/> ;
+    rdfs:comment "États et transitions tirés de l'article. L'article ne discute pas la voie de transmission : le contact direct vient de la fiche de l'OMS sur la maladie. Les noms français viennent de l'aide-mémoire no 103 de l'OMS ; sa version de mars 2014 donne aussi l'ancien nom, fièvre hémorragique à virus Ebola."@fr .
 
 althaus:EbolaVirus rdf:type owl:NamedIndividual , dsim:Virus ;
     dsim:pathogenName "Ebola virus (EBOV)" .

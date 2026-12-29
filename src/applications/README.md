@@ -27,3 +27,13 @@ Dans un modèle à compartiments, les taux (`rateExpression`), les équations (`
 - une condition initiale se nomme `X(0)` ou `X(t0)`, où `X` est le symbole d'un compartiment, ou d'un compteur comme les cas cumulés `C` chez Althaus ;
 - le taux d'un flux s'applique à chaque individu du compartiment de départ : le flux vaut le taux multiplié par l'effectif de ce compartiment ;
 - une équation s'écrit `dX/dt = …`, où `X` est le symbole du compartiment qu'elle gouverne.
+
+## Les noms des maladies
+
+Le nom de la maladie dans l'ontologie (`diseaseName`) est en anglais, comme les termes. Chaque application donne aussi à sa maladie les noms qu'une personne peut écrire, pour qu'un programme puisse la reconnaître :
+
+- `rdfs:label` : son nom, en anglais et en français ;
+- `skos:altLabel` : ses autres noms exacts, sigles compris, par exemple « MVE » pour la maladie à virus Ebola ;
+- `skos:hiddenLabel` : des noms courants mais imprécis, par exemple « coronavirus » pour le COVID-19. Un programme les accepte seulement après confirmation.
+
+La source de ces noms est parmi les `dcterms:source` de la maladie, et son commentaire dit laquelle.

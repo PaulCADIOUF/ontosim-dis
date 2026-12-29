@@ -31,7 +31,7 @@
     dcterms:created "2026" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:imports <https://w3id.org/ontosim-dis/1.5> ;
-    owl:versionInfo "1.0" .
+    owl:versionInfo "1.1" .
 
 dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
 dcterms:source rdf:type owl:AnnotationProperty .
@@ -43,12 +43,14 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 hunter:Measles rdf:type owl:NamedIndividual , dsim:DiseaseKnowledgeTemplate ;
     dsim:diseaseName "Measles" ;
+    rdfs:label "Measles"@en , "Rougeole"@fr ;
     dsim:hasPathogen hunter:MeaslesVirus ;
     dsim:hasTransmissionRoute dsim:AIRBORNE ;
     dsim:hasHealthState hunter:Susceptible , hunter:Exposed , hunter:Infectious , hunter:Recovered ;
     dsim:hasStateTransition hunter:Infection , hunter:EndOfLatency , hunter:Recovery ;
-    dcterms:source <https://doi.org/10.1371/journal.pone.0208775> ;
-    rdfs:comment "La rougeole, maladie qui se transmet par l'air. Quatre états, sensible, exposé, infecté et guéri, sur la forme SEIR de Keeling et Rohani (2008), réf. 29 de l'article."@fr .
+    dcterms:source <https://doi.org/10.1371/journal.pone.0208775> ,
+                   <https://www.who.int/mediacentre/factsheets/fs286/fr/> ;
+    rdfs:comment "La rougeole, maladie qui se transmet par l'air. Quatre états, sensible, exposé, infecté et guéri, sur la forme SEIR de Keeling et Rohani (2008), réf. 29 de l'article. Le nom français vient de la fiche de l'OMS sur la maladie."@fr .
 
 hunter:MeaslesVirus rdf:type owl:NamedIndividual , dsim:Virus ;
     dsim:pathogenName "Measles virus" .

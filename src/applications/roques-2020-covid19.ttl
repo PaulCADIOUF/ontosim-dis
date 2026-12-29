@@ -5,6 +5,7 @@
 @prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
 
 
 #    Application : le modele de Roques et al. (2020), decrit avec le vocabulaire d'OntoSim-Dis.
@@ -23,10 +24,12 @@
     dcterms:created "2026" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     owl:imports <https://w3id.org/ontosim-dis/1.5> ;
-    owl:versionInfo "1.0" .
+    owl:versionInfo "1.1" .
 
 dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
 dcterms:source rdf:type owl:AnnotationProperty .
+skos:altLabel rdf:type owl:AnnotationProperty .
+skos:hiddenLabel rdf:type owl:AnnotationProperty .
 
 
 #################################################################
@@ -35,13 +38,18 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 roques:Covid19 rdf:type owl:NamedIndividual , dsim:DiseaseKnowledgeTemplate ;
     dsim:diseaseName "COVID-19" ;
+    rdfs:label "COVID-19"@en , "COVID-19"@fr ;
+    skos:altLabel "Coronavirus disease 2019"@en , "COVID"@en ,
+                  "Maladie à coronavirus 2019"@fr , "COVID"@fr ;
+    skos:hiddenLabel "coronavirus"@fr , "corona"@fr ;
     dsim:hasPathogen roques:SarsCov2 ;
     dsim:hasTransmissionRoute dsim:DROPLET , dsim:DIRECT_CONTACT ;
     dsim:hasHealthState roques:Susceptible , roques:Infectious , roques:Recovered , roques:Dead ;
     dsim:hasStateTransition roques:Infection , roques:Recovery , roques:Death ;
     dcterms:source <https://doi.org/10.3389/fmed.2020.00274> ,
-                   <https://www.who.int/news-room/commentaries/detail/transmission-of-SARS-CoV-2-implications-for-infection-prevention-precautions> ;
-    rdfs:comment "États et transitions tirés de l'article. L'article ne discute pas les voies de transmission : les gouttelettes et le contact viennent de la note scientifique de l'OMS sur la transmission du SARS-CoV-2."@fr .
+                   <https://www.who.int/news-room/commentaries/detail/transmission-of-SARS-CoV-2-implications-for-infection-prevention-precautions> ,
+                   <https://vitrinelinguistique.oqlf.gouv.qc.ca/redirection/ficheuid/26557671> ;
+    rdfs:comment "États et transitions tirés de l'article. L'article ne discute pas les voies de transmission : les gouttelettes et le contact viennent de la note scientifique de l'OMS sur la transmission du SARS-CoV-2. Les noms français viennent de la fiche COVID-19 de l'Office québécois de la langue française. Coronavirus et corona nomment en principe la famille de virus : ce sont des noms courants, mais imprécis (skos:hiddenLabel)."@fr .
 
 roques:SarsCov2 rdf:type owl:NamedIndividual , dsim:Virus ;
     dsim:pathogenName "SARS-CoV-2" .
